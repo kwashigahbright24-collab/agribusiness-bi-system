@@ -1,0 +1,601 @@
+Expense_ID,Farmer_ID,Expense_Date,Expense_Category,Description,Amount_GHS,Payment_Method
+E00001,F0787,2026-03-26,Storage,Farm input purchase,1116.97,Bank Transfer
+E00002,F0921,2025-07-19,Utilities,Field labour payment,2239.45,Bank Transfer
+E00003,F0611,2026-10-28,Storage,Packaging materials,981.63,Mobile Money
+E00004,F0261,2025-06-14,Utilities,Packaging materials,2167.61,Cash
+E00005,F0751,2025-02-11,Storage,Packaging materials,127.34,Bank Transfer
+E00006,F0844,2025-08-15,Utilities,Field labour payment,900.71,Mobile Money
+E00007,F0957,2026-07-25,Labour,Packaging materials,2144.92,Cash
+E00008,F0791,2025-09-19,Packaging,Farm input purchase,2258.21,Bank Transfer
+E00009,F0204,2025-06-01,Storage,Produce transportation,1903.24,Bank Transfer
+E00010,F0164,2026-09-02,Packaging,Farm input purchase,1691.17,Mobile Money
+E00011,F0209,2025-04-18,Packaging,Packaging materials,2047.99,Mobile Money
+E00012,F0876,2025-04-21,Utilities,Packaging materials,1783.52,Mobile Money
+E00013,F0305,2026-09-21,Fertilizer,Farm promotion,672.84,Cash
+E00014,F0331,2025-08-13,Seeds,Produce transportation,1192.28,Bank Transfer
+E00015,F0891,2025-01-02,Packaging,Farm input purchase,1668.73,Bank Transfer
+E00016,F0205,2025-10-31,Storage,Field labour payment,1490.12,Bank Transfer
+E00017,F0407,2026-06-03,Packaging,Warehouse/storage fee,2218.49,Bank Transfer
+E00018,F0297,2026-06-14,Fertilizer,Farm promotion,1210.92,Mobile Money
+E00019,F0302,2025-03-02,Utilities,Farm input purchase,486.07,Bank Transfer
+E00020,F0596,2025-07-16,Packaging,Warehouse/storage fee,575.73,Bank Transfer
+E00021,F0742,2026-03-08,Labour,Produce transportation,2122.84,Cash
+E00022,F0266,2026-04-07,Marketing,Field labour payment,71.37,Mobile Money
+E00023,F0038,2026-03-11,Labour,Packaging materials,2179.37,Mobile Money
+E00024,F0640,2025-08-25,Fertilizer,Farm promotion,186.19,Mobile Money
+E00025,F0549,2026-08-27,Marketing,Field labour payment,1009.56,Bank Transfer
+E00026,F0660,2025-02-24,Labour,Farm promotion,2010.43,Mobile Money
+E00027,F0451,2026-07-30,Marketing,Farm input purchase,1048.66,Cash
+E00028,F0777,2026-10-19,Packaging,Warehouse/storage fee,2064.75,Cash
+E00029,F0625,2026-04-24,Fertilizer,Farm input purchase,295.73,Bank Transfer
+E00030,F0758,2025-10-28,Labour,Farm input purchase,1303.28,Bank Transfer
+E00031,F0732,2025-09-24,Marketing,Farm input purchase,1477.06,Mobile Money
+E00032,F0497,2025-11-01,Marketing,Warehouse/storage fee,2232.63,Mobile Money
+E00033,F0325,2025-04-27,Fertilizer,Packaging materials,279.37,Cash
+E00034,F0583,2025-06-05,Marketing,Warehouse/storage fee,879.57,Cash
+E00035,F0637,2026-03-21,Utilities,Farm input purchase,1665.4,Bank Transfer
+E00036,F0572,2026-01-20,Storage,Farm promotion,2450.83,Mobile Money
+E00037,F0525,2025-12-14,Fertilizer,Warehouse/storage fee,2128.27,Cash
+E00038,F0343,2025-11-28,Packaging,Produce transportation,2123.91,Mobile Money
+E00039,F0134,2025-02-24,Labour,Farm promotion,1317.1,Bank Transfer
+E00040,F0428,2026-08-30,Transportation,Farm input purchase,1432.53,Mobile Money
+E00041,F0882,2026-10-30,Marketing,Field labour payment,2153.52,Bank Transfer
+E00042,F0717,2025-06-21,Packaging,Farm input purchase,2180.58,Mobile Money
+E00043,F0755,2025-08-08,Transportation,Farm input purchase,2015.57,Mobile Money
+E00044,F0737,2026-03-17,Seeds,Farm promotion,2055.5,Bank Transfer
+E00045,F0922,2025-01-02,Utilities,Produce transportation,2205.09,Mobile Money
+E00046,F0227,2025-03-13,Labour,Packaging materials,328.77,Cash
+E00047,F0721,2026-09-23,Labour,Farm promotion,766.97,Mobile Money
+E00048,F0070,2025-05-01,Fertilizer,Warehouse/storage fee,2441.48,Mobile Money
+E00049,F0245,2026-02-08,Transportation,Produce transportation,1384.7,Mobile Money
+E00050,F0030,2026-09-09,Marketing,Produce transportation,482.34,Mobile Money
+E00051,F0431,2026-05-28,Marketing,Farm input purchase,1282.49,Bank Transfer
+E00052,F0141,2025-07-10,Transportation,Warehouse/storage fee,1632.17,Mobile Money
+E00053,F0387,2025-04-17,Packaging,Farm promotion,2079.14,Cash
+E00054,F0135,2026-05-17,Storage,Packaging materials,2039.83,Cash
+E00055,F0036,2025-10-10,Marketing,Produce transportation,170.64,Mobile Money
+E00056,F0478,2026-11-08,Packaging,Farm promotion,1161.14,Bank Transfer
+E00057,F0411,2026-03-27,Utilities,Produce transportation,100.39,Cash
+E00058,F0418,2025-01-08,Transportation,Produce transportation,2225.98,Mobile Money
+E00059,F0346,2025-06-25,Transportation,Farm promotion,476.07,Mobile Money
+E00060,F0410,2026-06-05,Labour,Produce transportation,1580.94,Bank Transfer
+E00061,F0004,2026-05-06,Seeds,Farm promotion,1448.02,Bank Transfer
+E00062,F0479,2026-06-03,Utilities,Farm input purchase,1582.55,Cash
+E00063,F0848,2025-06-13,Seeds,Produce transportation,1430.37,Cash
+E00064,F0140,2025-06-24,Labour,Produce transportation,1803.19,Bank Transfer
+E00065,F0144,2025-05-27,Packaging,Field labour payment,1583.97,Cash
+E00066,F0781,2026-05-02,Marketing,Farm promotion,271.24,Mobile Money
+E00067,F0501,2025-01-09,Transportation,Produce transportation,948.58,Cash
+E00068,F0258,2026-07-24,Packaging,Farm promotion,1389.15,Bank Transfer
+E00069,F0785,2025-07-17,Labour,Field labour payment,846.73,Cash
+E00070,F0325,2025-12-08,Transportation,Produce transportation,1912.81,Mobile Money
+E00071,F0605,2025-06-22,Utilities,Produce transportation,828.85,Mobile Money
+E00072,F0557,2025-10-25,Marketing,Packaging materials,2080.28,Cash
+E00073,F0170,2026-06-19,Fertilizer,Field labour payment,409.5,Bank Transfer
+E00074,F0756,2025-05-19,Utilities,Field labour payment,1935.01,Mobile Money
+E00075,F0619,2026-02-03,Storage,Packaging materials,499.49,Mobile Money
+E00076,F0209,2025-02-10,Storage,Field labour payment,1343.64,Cash
+E00077,F0758,2025-05-05,Labour,Warehouse/storage fee,835.28,Cash
+E00078,F0621,2026-04-24,Seeds,Produce transportation,1611.47,Cash
+E00079,F0855,2026-02-02,Transportation,Farm promotion,571.21,Mobile Money
+E00080,F0821,2026-03-04,Transportation,Field labour payment,1998.75,Bank Transfer
+E00081,F0319,2025-06-07,Fertilizer,Farm promotion,1455.28,Bank Transfer
+E00082,F0937,2025-05-25,Packaging,Produce transportation,2395.32,Bank Transfer
+E00083,F0034,2025-10-25,Fertilizer,Farm input purchase,1793.84,Mobile Money
+E00084,F0335,2025-04-01,Storage,Warehouse/storage fee,1538.12,Cash
+E00085,F0608,2026-09-13,Packaging,Field labour payment,2081.44,Cash
+E00086,F0535,2025-07-07,Seeds,Farm input purchase,588.22,Bank Transfer
+E00087,F0226,2026-05-18,Transportation,Packaging materials,1600.22,Bank Transfer
+E00088,F0200,2025-04-20,Packaging,Warehouse/storage fee,1006.49,Mobile Money
+E00089,F0781,2026-04-01,Utilities,Field labour payment,1872.29,Cash
+E00090,F0877,2025-05-23,Labour,Packaging materials,109.95,Bank Transfer
+E00091,F0680,2025-07-16,Utilities,Farm input purchase,1097.89,Bank Transfer
+E00092,F0531,2025-10-16,Seeds,Field labour payment,1646.67,Cash
+E00093,F0774,2025-03-29,Transportation,Warehouse/storage fee,1178.57,Bank Transfer
+E00094,F0241,2025-03-29,Storage,Farm input purchase,633.03,Mobile Money
+E00095,F0968,2026-06-11,Marketing,Produce transportation,1187.66,Bank Transfer
+E00096,F0125,2025-08-30,Marketing,Packaging materials,2131.87,Mobile Money
+E00097,F0585,2026-02-01,Marketing,Farm input purchase,556.76,Cash
+E00098,F0342,2026-03-28,Transportation,Farm promotion,949.57,Mobile Money
+E00099,F0905,2026-03-12,Transportation,Packaging materials,2476.32,Cash
+E00100,F0245,2026-03-15,Packaging,Produce transportation,2286.4,Cash
+E00101,F0642,2026-11-13,Marketing,Farm promotion,133.22,Bank Transfer
+E00102,F0157,2026-03-17,Marketing,Packaging materials,1349.31,Bank Transfer
+E00103,F0182,2025-09-01,Seeds,Warehouse/storage fee,210.26,Mobile Money
+E00104,F0417,2025-07-18,Labour,Farm input purchase,2313.57,Cash
+E00105,F0800,2026-07-14,Storage,Farm input purchase,1131.79,Mobile Money
+E00106,F0279,2025-10-22,Marketing,Farm input purchase,1075.17,Cash
+E00107,F0694,2026-01-26,Fertilizer,Packaging materials,718.72,Mobile Money
+E00108,F0572,2026-07-24,Marketing,Farm promotion,1443.61,Mobile Money
+E00109,F0978,2025-06-14,Utilities,Farm promotion,405.25,Cash
+E00110,F0301,2025-06-05,Transportation,Packaging materials,2007.44,Mobile Money
+E00111,F0244,2025-02-06,Utilities,Farm input purchase,1253.47,Mobile Money
+E00112,F0903,2025-02-20,Storage,Packaging materials,1437.83,Bank Transfer
+E00113,F0334,2026-03-07,Marketing,Packaging materials,2109.97,Bank Transfer
+E00114,F0215,2025-12-18,Fertilizer,Packaging materials,503.61,Bank Transfer
+E00115,F0822,2025-07-28,Marketing,Warehouse/storage fee,479.2,Bank Transfer
+E00116,F0813,2025-05-28,Transportation,Packaging materials,1080.96,Cash
+E00117,F0063,2026-05-02,Transportation,Warehouse/storage fee,1976.01,Mobile Money
+E00118,F0857,2025-03-01,Labour,Produce transportation,193.44,Mobile Money
+E00119,F0634,2026-05-05,Storage,Farm input purchase,1998.17,Bank Transfer
+E00120,F0279,2026-09-25,Fertilizer,Farm input purchase,1276.85,Mobile Money
+E00121,F0536,2025-11-15,Seeds,Farm promotion,1426.32,Bank Transfer
+E00122,F0239,2025-12-12,Labour,Produce transportation,1432.75,Mobile Money
+E00123,F0169,2026-01-10,Fertilizer,Field labour payment,187.61,Cash
+E00124,F0133,2025-03-08,Fertilizer,Field labour payment,661.94,Bank Transfer
+E00125,F0166,2026-03-14,Fertilizer,Farm input purchase,1900.48,Bank Transfer
+E00126,F0583,2025-09-13,Marketing,Farm promotion,1060.06,Cash
+E00127,F0811,2025-11-24,Marketing,Farm input purchase,1423.27,Cash
+E00128,F0487,2025-01-17,Storage,Field labour payment,2364.93,Bank Transfer
+E00129,F0016,2026-09-06,Storage,Produce transportation,163.37,Cash
+E00130,F0429,2025-08-22,Fertilizer,Produce transportation,1151.72,Cash
+E00131,F0747,2025-02-23,Transportation,Farm input purchase,935.12,Mobile Money
+E00132,F0836,2026-07-01,Labour,Field labour payment,310.8,Cash
+E00133,F0733,2026-11-16,Marketing,Warehouse/storage fee,2379.45,Cash
+E00134,F0370,2025-12-30,Labour,Field labour payment,2405.58,Bank Transfer
+E00135,F0650,2025-01-24,Utilities,Farm promotion,813.15,Cash
+E00136,F0069,2026-11-25,Seeds,Produce transportation,2369.46,Bank Transfer
+E00137,F0410,2025-05-26,Seeds,Farm input purchase,136.18,Mobile Money
+E00138,F0537,2025-06-18,Utilities,Farm input purchase,2453.2,Cash
+E00139,F0029,2026-05-11,Labour,Warehouse/storage fee,2098.03,Cash
+E00140,F0015,2025-08-20,Storage,Produce transportation,575.11,Mobile Money
+E00141,F0802,2025-03-01,Storage,Farm promotion,1518.89,Mobile Money
+E00142,F0221,2026-04-23,Storage,Warehouse/storage fee,2005.83,Bank Transfer
+E00143,F0126,2025-07-03,Storage,Farm input purchase,832.28,Cash
+E00144,F0593,2026-08-26,Utilities,Field labour payment,916.69,Mobile Money
+E00145,F0281,2025-04-18,Labour,Warehouse/storage fee,1590.98,Bank Transfer
+E00146,F0980,2026-09-26,Seeds,Farm input purchase,410.38,Cash
+E00147,F0947,2026-05-21,Packaging,Farm promotion,339.62,Bank Transfer
+E00148,F0824,2025-06-17,Seeds,Farm input purchase,662.02,Bank Transfer
+E00149,F0302,2026-02-09,Transportation,Warehouse/storage fee,1866.09,Cash
+E00150,F0876,2026-10-18,Seeds,Farm promotion,948.17,Cash
+E00151,F0256,2025-02-15,Packaging,Packaging materials,1293.03,Bank Transfer
+E00152,F0240,2026-07-28,Packaging,Warehouse/storage fee,528.85,Bank Transfer
+E00153,F0974,2025-11-18,Seeds,Farm promotion,525.56,Cash
+E00154,F0675,2026-10-26,Storage,Warehouse/storage fee,1643.61,Bank Transfer
+E00155,F0086,2025-05-26,Seeds,Warehouse/storage fee,315.52,Cash
+E00156,F0887,2026-05-18,Storage,Produce transportation,1686.21,Cash
+E00157,F0161,2026-11-08,Seeds,Field labour payment,1031.72,Mobile Money
+E00158,F0682,2025-08-29,Marketing,Farm promotion,1694.61,Bank Transfer
+E00159,F0439,2025-03-17,Storage,Field labour payment,985.24,Cash
+E00160,F0018,2025-10-02,Packaging,Produce transportation,2122.83,Mobile Money
+E00161,F0788,2026-02-23,Labour,Packaging materials,186.11,Cash
+E00162,F0687,2026-03-17,Utilities,Produce transportation,2238.58,Cash
+E00163,F0885,2025-12-03,Labour,Produce transportation,708.22,Bank Transfer
+E00164,F0612,2026-10-14,Utilities,Packaging materials,154.23,Mobile Money
+E00165,F0756,2026-02-09,Fertilizer,Field labour payment,1427.89,Bank Transfer
+E00166,F0907,2026-03-24,Utilities,Farm promotion,599.67,Bank Transfer
+E00167,F0977,2026-10-31,Marketing,Field labour payment,1175.05,Bank Transfer
+E00168,F0561,2026-10-19,Fertilizer,Produce transportation,2015.67,Cash
+E00169,F0017,2025-08-27,Fertilizer,Farm promotion,1989.29,Bank Transfer
+E00170,F0346,2025-07-19,Marketing,Produce transportation,1520.94,Bank Transfer
+E00171,F0620,2026-06-08,Labour,Warehouse/storage fee,2445.79,Mobile Money
+E00172,F0110,2026-01-03,Storage,Packaging materials,1186.19,Cash
+E00173,F0117,2025-11-09,Fertilizer,Field labour payment,146.5,Cash
+E00174,F0395,2026-05-04,Labour,Warehouse/storage fee,2057.59,Mobile Money
+E00175,F0911,2026-04-07,Storage,Field labour payment,592.17,Cash
+E00176,F0322,2026-10-01,Marketing,Warehouse/storage fee,481.79,Cash
+E00177,F0936,2025-09-13,Labour,Farm input purchase,221.52,Mobile Money
+E00178,F0803,2026-06-12,Transportation,Warehouse/storage fee,853.35,Mobile Money
+E00179,F0304,2025-06-08,Labour,Farm input purchase,849.09,Bank Transfer
+E00180,F0232,2026-10-17,Storage,Farm promotion,791.79,Bank Transfer
+E00181,F0828,2025-02-28,Marketing,Packaging materials,1503.32,Cash
+E00182,F0757,2026-06-09,Utilities,Farm input purchase,1891.28,Cash
+E00183,F0631,2025-03-13,Utilities,Farm input purchase,2347.53,Cash
+E00184,F0979,2026-09-08,Fertilizer,Field labour payment,280.42,Cash
+E00185,F0101,2026-11-02,Packaging,Farm promotion,418.44,Mobile Money
+E00186,F0386,2026-07-26,Packaging,Packaging materials,1495.11,Bank Transfer
+E00187,F0603,2026-07-06,Labour,Field labour payment,290.43,Bank Transfer
+E00188,F0072,2025-12-01,Marketing,Field labour payment,958.37,Bank Transfer
+E00189,F0977,2025-06-21,Marketing,Farm input purchase,1580.15,Mobile Money
+E00190,F0572,2026-11-20,Fertilizer,Field labour payment,1962.34,Mobile Money
+E00191,F0309,2026-01-05,Marketing,Farm promotion,583.12,Bank Transfer
+E00192,F0240,2026-07-25,Utilities,Packaging materials,1686.56,Cash
+E00193,F0002,2026-05-15,Storage,Produce transportation,1632.38,Mobile Money
+E00194,F0593,2026-05-06,Labour,Farm input purchase,2156.06,Mobile Money
+E00195,F0977,2025-09-04,Utilities,Produce transportation,818.68,Mobile Money
+E00196,F0037,2025-10-26,Packaging,Produce transportation,1887.73,Mobile Money
+E00197,F0414,2025-11-04,Marketing,Farm input purchase,1892.4,Mobile Money
+E00198,F0663,2026-02-26,Storage,Packaging materials,636.03,Cash
+E00199,F0431,2026-05-18,Marketing,Packaging materials,1571.84,Bank Transfer
+E00200,F0651,2025-05-19,Labour,Farm promotion,1704.15,Bank Transfer
+E00201,F0713,2025-06-08,Transportation,Produce transportation,722.35,Bank Transfer
+E00202,F0966,2025-02-03,Labour,Field labour payment,1156.91,Bank Transfer
+E00203,F0605,2026-01-03,Marketing,Warehouse/storage fee,1117.66,Mobile Money
+E00204,F0710,2026-04-13,Storage,Produce transportation,1945.1,Cash
+E00205,F0302,2025-05-27,Storage,Packaging materials,51.69,Cash
+E00206,F0151,2026-05-13,Storage,Warehouse/storage fee,1277.52,Bank Transfer
+E00207,F0100,2025-01-03,Packaging,Farm promotion,501.63,Cash
+E00208,F0110,2026-08-29,Transportation,Field labour payment,1634.76,Mobile Money
+E00209,F0828,2026-04-28,Labour,Packaging materials,1716.9,Cash
+E00210,F0041,2026-04-23,Transportation,Farm input purchase,1277.76,Cash
+E00211,F0484,2026-05-10,Seeds,Warehouse/storage fee,1377.97,Cash
+E00212,F0614,2025-09-08,Storage,Farm input purchase,821.89,Cash
+E00213,F0673,2026-11-28,Utilities,Warehouse/storage fee,817.64,Cash
+E00214,F0067,2026-06-06,Fertilizer,Field labour payment,1875.54,Mobile Money
+E00215,F0861,2025-05-07,Storage,Produce transportation,372.74,Bank Transfer
+E00216,F0438,2026-10-07,Fertilizer,Farm input purchase,1940.18,Cash
+E00217,F0018,2026-06-01,Fertilizer,Warehouse/storage fee,1654.78,Bank Transfer
+E00218,F0133,2025-08-06,Marketing,Produce transportation,2216.96,Mobile Money
+E00219,F0860,2026-10-25,Packaging,Packaging materials,687.35,Bank Transfer
+E00220,F0944,2025-06-23,Fertilizer,Produce transportation,1290.14,Mobile Money
+E00221,F0752,2026-03-27,Fertilizer,Farm input purchase,145.52,Bank Transfer
+E00222,F0334,2026-04-14,Transportation,Packaging materials,2285.64,Bank Transfer
+E00223,F0947,2026-11-05,Labour,Warehouse/storage fee,1704.71,Bank Transfer
+E00224,F0276,2026-02-03,Transportation,Packaging materials,1576.04,Mobile Money
+E00225,F0234,2026-11-27,Packaging,Field labour payment,1845.09,Bank Transfer
+E00226,F0765,2025-07-18,Labour,Warehouse/storage fee,746.61,Bank Transfer
+E00227,F0323,2026-07-15,Storage,Packaging materials,1529.46,Cash
+E00228,F0520,2025-06-21,Fertilizer,Field labour payment,2012.26,Bank Transfer
+E00229,F0662,2026-11-30,Fertilizer,Farm input purchase,271.22,Cash
+E00230,F0167,2026-06-18,Transportation,Field labour payment,2399.1,Mobile Money
+E00231,F0926,2026-03-14,Transportation,Farm input purchase,2235.12,Cash
+E00232,F0167,2025-02-16,Transportation,Warehouse/storage fee,2409.4,Bank Transfer
+E00233,F0993,2025-12-14,Seeds,Farm input purchase,2030.45,Bank Transfer
+E00234,F0278,2025-04-11,Utilities,Farm input purchase,771.06,Bank Transfer
+E00235,F0417,2026-10-04,Packaging,Farm input purchase,1474.81,Cash
+E00236,F0254,2025-09-23,Seeds,Field labour payment,344.4,Cash
+E00237,F0540,2026-08-04,Marketing,Farm input purchase,1897.71,Mobile Money
+E00238,F0001,2026-09-26,Utilities,Packaging materials,426.42,Cash
+E00239,F0171,2025-03-18,Utilities,Farm input purchase,2173.72,Mobile Money
+E00240,F0520,2026-06-15,Marketing,Warehouse/storage fee,639.36,Cash
+E00241,F0694,2025-07-31,Storage,Packaging materials,443.01,Mobile Money
+E00242,F0963,2025-03-18,Marketing,Farm input purchase,223.72,Mobile Money
+E00243,F0838,2025-07-02,Seeds,Produce transportation,1792.84,Mobile Money
+E00244,F0922,2026-01-20,Utilities,Farm input purchase,506.2,Bank Transfer
+E00245,F0799,2026-08-21,Transportation,Farm promotion,534.29,Bank Transfer
+E00246,F0777,2026-04-29,Seeds,Packaging materials,465.76,Cash
+E00247,F0346,2025-06-13,Marketing,Warehouse/storage fee,799.2,Mobile Money
+E00248,F0906,2025-07-26,Fertilizer,Produce transportation,2355.97,Bank Transfer
+E00249,F0964,2025-08-01,Packaging,Farm input purchase,1242.22,Bank Transfer
+E00250,F0514,2026-05-30,Seeds,Field labour payment,689.15,Mobile Money
+E00251,F0121,2025-12-29,Transportation,Produce transportation,467.46,Cash
+E00252,F0043,2025-01-17,Fertilizer,Warehouse/storage fee,96.31,Mobile Money
+E00253,F0494,2025-02-23,Packaging,Produce transportation,944.23,Bank Transfer
+E00254,F0635,2025-02-22,Storage,Farm promotion,319.65,Cash
+E00255,F0555,2026-11-03,Storage,Produce transportation,116.18,Mobile Money
+E00256,F0897,2025-12-19,Fertilizer,Field labour payment,302.3,Mobile Money
+E00257,F0537,2025-12-10,Seeds,Produce transportation,830.38,Cash
+E00258,F0662,2026-06-16,Transportation,Farm input purchase,1889.62,Mobile Money
+E00259,F0758,2025-05-14,Transportation,Warehouse/storage fee,214.12,Bank Transfer
+E00260,F0895,2025-01-23,Labour,Farm input purchase,1712.75,Mobile Money
+E00261,F0610,2025-07-09,Packaging,Packaging materials,1570.33,Bank Transfer
+E00262,F0558,2025-05-26,Seeds,Produce transportation,2210.88,Mobile Money
+E00263,F0078,2026-07-12,Transportation,Produce transportation,500.77,Bank Transfer
+E00264,F0643,2026-07-27,Fertilizer,Packaging materials,1995.96,Mobile Money
+E00265,F0180,2026-03-20,Labour,Warehouse/storage fee,2168.92,Bank Transfer
+E00266,F0369,2026-09-29,Seeds,Farm promotion,2442.39,Cash
+E00267,F0533,2025-11-21,Utilities,Field labour payment,2030.95,Mobile Money
+E00268,F0083,2025-06-18,Packaging,Warehouse/storage fee,353.23,Cash
+E00269,F0695,2025-08-20,Marketing,Farm promotion,2370.47,Cash
+E00270,F0281,2025-04-10,Fertilizer,Farm promotion,2046.73,Cash
+E00271,F0515,2026-09-22,Seeds,Farm promotion,570.2,Cash
+E00272,F0351,2026-02-27,Transportation,Warehouse/storage fee,454.73,Cash
+E00273,F0356,2026-06-25,Transportation,Field labour payment,2344.21,Bank Transfer
+E00274,F0394,2025-07-16,Marketing,Warehouse/storage fee,431.46,Mobile Money
+E00275,F0052,2026-05-17,Labour,Warehouse/storage fee,1953.9,Bank Transfer
+E00276,F0196,2025-08-20,Storage,Field labour payment,1042.89,Bank Transfer
+E00277,F0786,2025-11-08,Seeds,Warehouse/storage fee,1823.32,Bank Transfer
+E00278,F0122,2026-04-01,Transportation,Warehouse/storage fee,275.04,Mobile Money
+E00279,F0498,2026-11-17,Marketing,Produce transportation,1826.39,Bank Transfer
+E00280,F0141,2026-01-26,Storage,Farm promotion,1304.18,Mobile Money
+E00281,F0539,2026-05-12,Storage,Farm input purchase,2255.93,Mobile Money
+E00282,F0644,2026-02-20,Packaging,Warehouse/storage fee,511.58,Bank Transfer
+E00283,F0469,2025-10-24,Labour,Warehouse/storage fee,317.92,Cash
+E00284,F0772,2026-10-14,Labour,Farm input purchase,530.74,Cash
+E00285,F0266,2026-11-03,Utilities,Produce transportation,242.51,Cash
+E00286,F0558,2025-08-05,Fertilizer,Packaging materials,2451.37,Bank Transfer
+E00287,F0277,2026-09-19,Seeds,Field labour payment,351.0,Mobile Money
+E00288,F0509,2025-11-12,Seeds,Farm promotion,542.08,Cash
+E00289,F0064,2026-06-02,Packaging,Packaging materials,2033.73,Bank Transfer
+E00290,F0270,2025-12-28,Marketing,Field labour payment,654.55,Cash
+E00291,F0708,2026-06-21,Marketing,Produce transportation,594.62,Cash
+E00292,F0779,2026-09-02,Packaging,Farm input purchase,1697.16,Mobile Money
+E00293,F0272,2025-10-24,Fertilizer,Farm input purchase,1026.97,Bank Transfer
+E00294,F0259,2026-05-05,Marketing,Warehouse/storage fee,2096.92,Bank Transfer
+E00295,F0299,2025-12-21,Seeds,Farm promotion,1613.76,Bank Transfer
+E00296,F0280,2026-07-13,Seeds,Field labour payment,756.13,Bank Transfer
+E00297,F0994,2025-05-14,Marketing,Field labour payment,1514.91,Cash
+E00298,F0652,2026-05-25,Seeds,Warehouse/storage fee,2172.83,Mobile Money
+E00299,F0386,2026-02-21,Labour,Packaging materials,942.98,Bank Transfer
+E00300,F0462,2025-11-12,Marketing,Farm input purchase,1854.35,Bank Transfer
+E00301,F0511,2025-09-16,Seeds,Warehouse/storage fee,1068.79,Mobile Money
+E00302,F0553,2026-05-06,Packaging,Field labour payment,1380.53,Cash
+E00303,F0387,2025-08-31,Transportation,Farm input purchase,1847.57,Bank Transfer
+E00304,F0975,2025-01-23,Marketing,Produce transportation,198.29,Mobile Money
+E00305,F0291,2026-10-25,Labour,Warehouse/storage fee,1164.63,Mobile Money
+E00306,F0428,2025-11-10,Storage,Packaging materials,283.27,Bank Transfer
+E00307,F0006,2025-04-26,Packaging,Packaging materials,1826.26,Mobile Money
+E00308,F0492,2025-06-07,Labour,Field labour payment,1539.13,Mobile Money
+E00309,F0855,2026-08-04,Labour,Produce transportation,850.98,Cash
+E00310,F0998,2025-08-20,Transportation,Warehouse/storage fee,236.89,Cash
+E00311,F0474,2025-07-16,Seeds,Packaging materials,2318.22,Mobile Money
+E00312,F0140,2025-12-07,Labour,Field labour payment,821.76,Bank Transfer
+E00313,F0720,2025-01-21,Seeds,Farm promotion,724.67,Bank Transfer
+E00314,F0641,2026-01-27,Seeds,Farm input purchase,297.46,Mobile Money
+E00315,F0959,2025-01-29,Storage,Farm promotion,1464.52,Bank Transfer
+E00316,F0506,2026-08-08,Utilities,Warehouse/storage fee,700.85,Cash
+E00317,F0003,2025-10-27,Marketing,Farm input purchase,2114.99,Bank Transfer
+E00318,F0901,2025-06-02,Marketing,Field labour payment,1722.78,Mobile Money
+E00319,F0676,2025-11-14,Storage,Produce transportation,59.59,Cash
+E00320,F0801,2025-05-03,Labour,Farm promotion,1435.9,Cash
+E00321,F0119,2025-08-12,Storage,Packaging materials,617.99,Bank Transfer
+E00322,F0458,2025-04-02,Fertilizer,Field labour payment,87.65,Mobile Money
+E00323,F0458,2026-04-13,Utilities,Farm promotion,1567.45,Cash
+E00324,F0268,2026-11-14,Packaging,Farm input purchase,552.04,Bank Transfer
+E00325,F0847,2025-12-06,Fertilizer,Warehouse/storage fee,2254.11,Cash
+E00326,F0189,2025-03-10,Labour,Warehouse/storage fee,1454.78,Mobile Money
+E00327,F0072,2025-02-21,Seeds,Produce transportation,562.5,Bank Transfer
+E00328,F0235,2026-08-05,Seeds,Farm input purchase,2448.86,Cash
+E00329,F0990,2025-09-01,Transportation,Farm promotion,1388.78,Bank Transfer
+E00330,F0114,2025-07-26,Transportation,Farm promotion,455.41,Bank Transfer
+E00331,F0581,2025-03-13,Seeds,Produce transportation,1317.24,Bank Transfer
+E00332,F0184,2026-04-09,Seeds,Field labour payment,2400.41,Bank Transfer
+E00333,F0395,2025-02-13,Marketing,Field labour payment,1089.32,Bank Transfer
+E00334,F0552,2026-09-25,Seeds,Farm input purchase,1092.1,Cash
+E00335,F0020,2025-05-26,Seeds,Packaging materials,1179.76,Cash
+E00336,F0242,2025-02-18,Marketing,Packaging materials,736.25,Cash
+E00337,F0587,2026-05-05,Utilities,Produce transportation,446.37,Cash
+E00338,F0015,2025-09-05,Transportation,Packaging materials,1468.37,Mobile Money
+E00339,F0495,2026-05-02,Transportation,Packaging materials,2240.79,Cash
+E00340,F0604,2025-01-28,Transportation,Farm input purchase,1852.54,Mobile Money
+E00341,F0216,2026-08-26,Labour,Produce transportation,285.66,Mobile Money
+E00342,F0163,2025-08-05,Packaging,Farm promotion,1032.08,Mobile Money
+E00343,F0491,2026-06-13,Seeds,Warehouse/storage fee,62.97,Mobile Money
+E00344,F0719,2026-10-17,Transportation,Farm promotion,804.45,Cash
+E00345,F0013,2026-01-10,Fertilizer,Farm promotion,1689.97,Cash
+E00346,F0338,2025-08-22,Packaging,Farm input purchase,761.07,Bank Transfer
+E00347,F1000,2025-08-07,Seeds,Field labour payment,2109.37,Mobile Money
+E00348,F0336,2026-04-25,Transportation,Produce transportation,1219.59,Mobile Money
+E00349,F0333,2025-01-05,Storage,Packaging materials,1689.46,Mobile Money
+E00350,F0738,2025-04-13,Packaging,Warehouse/storage fee,2215.47,Mobile Money
+E00351,F0481,2026-03-29,Labour,Warehouse/storage fee,1722.89,Bank Transfer
+E00352,F0392,2025-01-18,Marketing,Warehouse/storage fee,2248.45,Mobile Money
+E00353,F0785,2025-07-22,Utilities,Farm input purchase,2029.76,Mobile Money
+E00354,F0031,2026-03-29,Transportation,Warehouse/storage fee,1439.31,Bank Transfer
+E00355,F0713,2025-06-24,Marketing,Warehouse/storage fee,778.22,Cash
+E00356,F0381,2026-10-13,Transportation,Warehouse/storage fee,780.45,Bank Transfer
+E00357,F0889,2026-11-13,Labour,Packaging materials,2194.56,Mobile Money
+E00358,F0725,2025-01-24,Marketing,Farm input purchase,182.02,Cash
+E00359,F0942,2025-05-02,Marketing,Farm input purchase,2356.52,Bank Transfer
+E00360,F0129,2026-09-27,Transportation,Warehouse/storage fee,851.3,Bank Transfer
+E00361,F0190,2025-01-23,Transportation,Farm promotion,1860.23,Cash
+E00362,F0904,2025-12-07,Fertilizer,Warehouse/storage fee,858.57,Bank Transfer
+E00363,F0391,2026-10-26,Seeds,Produce transportation,2385.59,Cash
+E00364,F0816,2026-02-16,Seeds,Packaging materials,139.36,Cash
+E00365,F0687,2025-08-02,Labour,Field labour payment,915.63,Bank Transfer
+E00366,F0500,2025-01-05,Seeds,Packaging materials,2175.28,Bank Transfer
+E00367,F0046,2025-10-03,Packaging,Field labour payment,721.44,Bank Transfer
+E00368,F0074,2026-01-14,Utilities,Warehouse/storage fee,725.27,Mobile Money
+E00369,F0717,2025-02-26,Packaging,Warehouse/storage fee,2251.94,Cash
+E00370,F0098,2026-01-05,Seeds,Farm input purchase,2084.93,Mobile Money
+E00371,F0005,2025-10-10,Packaging,Farm promotion,309.14,Mobile Money
+E00372,F0220,2025-08-16,Packaging,Warehouse/storage fee,1471.44,Cash
+E00373,F0915,2026-11-11,Marketing,Produce transportation,597.32,Mobile Money
+E00374,F0627,2026-09-17,Marketing,Produce transportation,577.09,Cash
+E00375,F0719,2026-05-01,Seeds,Farm input purchase,1557.74,Cash
+E00376,F0653,2026-02-18,Marketing,Farm promotion,353.47,Cash
+E00377,F0566,2025-11-28,Utilities,Farm input purchase,1200.96,Cash
+E00378,F0257,2025-02-19,Fertilizer,Farm promotion,676.76,Cash
+E00379,F0429,2025-08-03,Packaging,Packaging materials,2142.11,Bank Transfer
+E00380,F0545,2025-01-08,Fertilizer,Farm promotion,1408.51,Bank Transfer
+E00381,F0989,2025-09-13,Labour,Produce transportation,577.02,Mobile Money
+E00382,F0900,2025-11-28,Transportation,Farm promotion,2319.84,Mobile Money
+E00383,F0737,2026-03-04,Seeds,Produce transportation,2066.1,Cash
+E00384,F0814,2025-09-06,Packaging,Produce transportation,699.97,Bank Transfer
+E00385,F0808,2025-06-27,Seeds,Produce transportation,2404.57,Bank Transfer
+E00386,F0668,2026-05-12,Transportation,Farm promotion,705.96,Bank Transfer
+E00387,F0826,2025-04-17,Labour,Produce transportation,766.98,Mobile Money
+E00388,F0074,2025-03-29,Packaging,Produce transportation,995.61,Cash
+E00389,F0022,2026-05-02,Utilities,Packaging materials,453.77,Mobile Money
+E00390,F0445,2026-02-14,Fertilizer,Packaging materials,1733.19,Mobile Money
+E00391,F0055,2026-08-31,Labour,Packaging materials,1415.48,Cash
+E00392,F0340,2026-06-01,Fertilizer,Produce transportation,2241.43,Cash
+E00393,F0199,2026-09-23,Fertilizer,Farm input purchase,640.14,Cash
+E00394,F0958,2026-04-10,Transportation,Farm promotion,467.07,Bank Transfer
+E00395,F0656,2026-08-12,Utilities,Produce transportation,928.63,Cash
+E00396,F0042,2025-04-29,Marketing,Farm promotion,407.97,Bank Transfer
+E00397,F0624,2026-01-06,Storage,Produce transportation,2368.07,Bank Transfer
+E00398,F0733,2026-10-23,Labour,Packaging materials,1807.74,Cash
+E00399,F0326,2026-07-06,Marketing,Packaging materials,2000.67,Mobile Money
+E00400,F0883,2025-10-09,Labour,Farm promotion,1882.71,Cash
+E00401,F0973,2026-10-10,Packaging,Farm input purchase,644.91,Bank Transfer
+E00402,F0981,2025-08-07,Storage,Packaging materials,394.61,Mobile Money
+E00403,F0094,2025-01-17,Storage,Farm input purchase,1102.11,Cash
+E00404,F0450,2026-07-11,Labour,Farm promotion,2081.1,Bank Transfer
+E00405,F0777,2025-10-16,Labour,Packaging materials,859.76,Bank Transfer
+E00406,F0443,2025-01-24,Seeds,Farm promotion,73.43,Bank Transfer
+E00407,F0481,2025-05-23,Storage,Field labour payment,1667.15,Mobile Money
+E00408,F0329,2025-02-20,Storage,Farm input purchase,540.15,Bank Transfer
+E00409,F0419,2026-11-28,Labour,Packaging materials,1379.95,Mobile Money
+E00410,F0695,2026-08-16,Storage,Farm input purchase,86.46,Mobile Money
+E00411,F0026,2026-10-12,Fertilizer,Produce transportation,1296.68,Mobile Money
+E00412,F0800,2025-05-08,Labour,Field labour payment,1014.34,Cash
+E00413,F0728,2026-07-15,Marketing,Field labour payment,2207.01,Mobile Money
+E00414,F0139,2026-01-30,Storage,Farm input purchase,1818.44,Bank Transfer
+E00415,F0772,2025-07-26,Storage,Packaging materials,138.27,Cash
+E00416,F0522,2026-04-13,Utilities,Warehouse/storage fee,1984.33,Mobile Money
+E00417,F0319,2026-10-28,Packaging,Produce transportation,1988.51,Cash
+E00418,F0456,2025-11-18,Storage,Field labour payment,1675.35,Mobile Money
+E00419,F0517,2025-01-21,Labour,Farm input purchase,2326.78,Bank Transfer
+E00420,F0211,2026-08-12,Utilities,Warehouse/storage fee,2017.97,Bank Transfer
+E00421,F0607,2025-05-12,Storage,Warehouse/storage fee,586.3,Cash
+E00422,F0630,2025-05-08,Packaging,Packaging materials,984.79,Bank Transfer
+E00423,F0368,2026-03-08,Fertilizer,Produce transportation,907.31,Cash
+E00424,F0461,2026-07-13,Utilities,Packaging materials,1287.02,Cash
+E00425,F0616,2026-07-09,Seeds,Farm promotion,2386.6,Bank Transfer
+E00426,F0504,2026-08-30,Seeds,Farm promotion,1558.22,Cash
+E00427,F0435,2026-09-10,Transportation,Field labour payment,816.7,Cash
+E00428,F0957,2025-03-31,Fertilizer,Produce transportation,2356.72,Cash
+E00429,F0879,2025-07-30,Fertilizer,Farm promotion,1765.67,Mobile Money
+E00430,F0380,2026-05-19,Transportation,Packaging materials,701.9,Mobile Money
+E00431,F0719,2025-10-01,Transportation,Warehouse/storage fee,2270.96,Bank Transfer
+E00432,F0811,2026-05-16,Seeds,Farm promotion,893.32,Bank Transfer
+E00433,F0111,2025-11-14,Utilities,Farm input purchase,1314.72,Bank Transfer
+E00434,F0592,2025-11-12,Utilities,Packaging materials,1224.1,Mobile Money
+E00435,F0800,2026-03-02,Fertilizer,Packaging materials,2312.9,Cash
+E00436,F0058,2026-08-27,Labour,Field labour payment,700.88,Bank Transfer
+E00437,F0338,2026-07-27,Utilities,Packaging materials,866.6,Mobile Money
+E00438,F0798,2025-08-25,Storage,Farm input purchase,1667.39,Cash
+E00439,F0936,2026-04-19,Marketing,Produce transportation,2222.21,Mobile Money
+E00440,F0993,2025-05-20,Labour,Produce transportation,331.47,Mobile Money
+E00441,F0604,2026-03-19,Fertilizer,Produce transportation,564.21,Mobile Money
+E00442,F0043,2025-10-14,Fertilizer,Packaging materials,2372.68,Mobile Money
+E00443,F0028,2026-10-10,Storage,Farm promotion,1954.38,Bank Transfer
+E00444,F0812,2026-05-12,Transportation,Farm promotion,897.87,Cash
+E00445,F0735,2025-02-21,Labour,Warehouse/storage fee,926.21,Bank Transfer
+E00446,F0194,2026-09-01,Seeds,Field labour payment,1200.36,Cash
+E00447,F0131,2026-05-22,Marketing,Farm promotion,1700.81,Cash
+E00448,F0146,2025-05-31,Marketing,Farm promotion,1424.55,Bank Transfer
+E00449,F0878,2025-07-17,Labour,Farm promotion,1951.49,Cash
+E00450,F0765,2025-05-01,Packaging,Farm promotion,182.71,Bank Transfer
+E00451,F0949,2025-08-05,Labour,Warehouse/storage fee,2056.65,Bank Transfer
+E00452,F0114,2026-10-22,Utilities,Warehouse/storage fee,192.23,Mobile Money
+E00453,F0696,2026-09-23,Seeds,Warehouse/storage fee,2208.39,Mobile Money
+E00454,F0924,2026-01-21,Storage,Packaging materials,155.97,Bank Transfer
+E00455,F0533,2025-09-11,Marketing,Packaging materials,363.19,Bank Transfer
+E00456,F0775,2026-10-31,Fertilizer,Produce transportation,491.45,Mobile Money
+E00457,F0603,2025-05-20,Fertilizer,Farm promotion,596.47,Cash
+E00458,F0008,2026-06-14,Labour,Packaging materials,1034.32,Mobile Money
+E00459,F0429,2026-11-27,Utilities,Packaging materials,1655.93,Cash
+E00460,F0262,2026-08-21,Storage,Warehouse/storage fee,2236.88,Cash
+E00461,F0084,2026-05-18,Fertilizer,Farm input purchase,1335.03,Bank Transfer
+E00462,F0596,2026-09-21,Seeds,Farm promotion,1354.6,Mobile Money
+E00463,F0929,2025-06-02,Storage,Packaging materials,832.3,Bank Transfer
+E00464,F0054,2026-11-19,Marketing,Farm promotion,2011.67,Bank Transfer
+E00465,F0330,2025-03-05,Labour,Farm input purchase,320.69,Cash
+E00466,F0670,2025-01-10,Transportation,Field labour payment,787.7,Bank Transfer
+E00467,F0313,2025-05-20,Transportation,Farm promotion,287.6,Bank Transfer
+E00468,F0117,2026-03-02,Transportation,Warehouse/storage fee,574.74,Cash
+E00469,F0192,2025-06-23,Fertilizer,Packaging materials,1487.16,Mobile Money
+E00470,F0025,2026-03-19,Labour,Produce transportation,358.6,Bank Transfer
+E00471,F0993,2025-03-19,Seeds,Packaging materials,296.51,Cash
+E00472,F0492,2026-05-03,Seeds,Packaging materials,2073.48,Cash
+E00473,F0943,2025-06-10,Utilities,Field labour payment,339.83,Mobile Money
+E00474,F0686,2026-01-01,Labour,Packaging materials,1539.73,Bank Transfer
+E00475,F0350,2025-03-23,Storage,Packaging materials,912.43,Cash
+E00476,F0943,2026-11-10,Packaging,Field labour payment,2246.1,Bank Transfer
+E00477,F0261,2025-09-22,Fertilizer,Produce transportation,1783.5,Bank Transfer
+E00478,F0181,2026-02-27,Marketing,Warehouse/storage fee,195.6,Cash
+E00479,F0806,2025-12-06,Labour,Warehouse/storage fee,2243.9,Cash
+E00480,F0554,2026-02-21,Utilities,Produce transportation,1064.05,Mobile Money
+E00481,F0423,2025-11-15,Transportation,Packaging materials,780.66,Mobile Money
+E00482,F0589,2025-02-21,Utilities,Field labour payment,1698.32,Cash
+E00483,F0968,2026-08-03,Storage,Produce transportation,1809.04,Cash
+E00484,F0281,2026-03-26,Fertilizer,Packaging materials,792.96,Mobile Money
+E00485,F0902,2025-06-27,Utilities,Field labour payment,911.56,Bank Transfer
+E00486,F0911,2025-02-28,Storage,Field labour payment,433.01,Mobile Money
+E00487,F0760,2026-09-13,Marketing,Packaging materials,1503.94,Bank Transfer
+E00488,F0158,2025-08-21,Fertilizer,Farm promotion,2394.43,Bank Transfer
+E00489,F0090,2026-09-27,Marketing,Produce transportation,1070.73,Mobile Money
+E00490,F0121,2026-06-20,Utilities,Farm promotion,2490.71,Bank Transfer
+E00491,F0703,2026-11-02,Seeds,Farm promotion,482.22,Mobile Money
+E00492,F0400,2026-04-07,Seeds,Warehouse/storage fee,2000.44,Bank Transfer
+E00493,F0988,2025-05-07,Seeds,Farm promotion,2323.87,Bank Transfer
+E00494,F0007,2025-01-25,Labour,Produce transportation,1735.73,Bank Transfer
+E00495,F0374,2025-06-21,Marketing,Warehouse/storage fee,317.85,Cash
+E00496,F0265,2025-11-04,Utilities,Farm input purchase,850.03,Cash
+E00497,F0882,2026-03-13,Fertilizer,Field labour payment,259.88,Bank Transfer
+E00498,F0122,2026-09-19,Fertilizer,Packaging materials,1524.28,Bank Transfer
+E00499,F0409,2025-04-09,Transportation,Farm input purchase,2495.46,Mobile Money
+E00500,F0867,2026-03-20,Packaging,Warehouse/storage fee,968.15,Cash
+E00501,F0972,2025-03-01,Seeds,Farm promotion,449.22,Bank Transfer
+E00502,F0917,2025-12-03,Utilities,Farm input purchase,708.17,Mobile Money
+E00503,F0654,2025-02-21,Utilities,Farm promotion,1448.46,Cash
+E00504,F0163,2025-09-19,Fertilizer,Farm input purchase,1443.96,Mobile Money
+E00505,F0097,2026-02-28,Storage,Farm input purchase,613.06,Cash
+E00506,F0412,2026-06-01,Utilities,Warehouse/storage fee,1889.23,Cash
+E00507,F0480,2026-07-17,Marketing,Warehouse/storage fee,265.63,Cash
+E00508,F0515,2026-01-02,Storage,Farm promotion,1576.45,Bank Transfer
+E00509,F0050,2025-06-30,Seeds,Produce transportation,1092.96,Cash
+E00510,F0676,2026-10-01,Marketing,Packaging materials,361.58,Mobile Money
+E00511,F0396,2026-10-15,Seeds,Farm input purchase,1604.24,Cash
+E00512,F0109,2026-11-08,Utilities,Warehouse/storage fee,1698.97,Mobile Money
+E00513,F0916,2026-07-08,Labour,Farm promotion,1128.05,Bank Transfer
+E00514,F0357,2026-06-28,Marketing,Packaging materials,2005.08,Bank Transfer
+E00515,F0233,2025-02-24,Utilities,Farm promotion,1297.83,Cash
+E00516,F0493,2026-02-05,Packaging,Produce transportation,750.1,Mobile Money
+E00517,F0951,2025-10-12,Fertilizer,Farm promotion,2386.32,Cash
+E00518,F0825,2025-07-01,Fertilizer,Packaging materials,2362.91,Mobile Money
+E00519,F0100,2025-02-17,Marketing,Farm input purchase,284.27,Cash
+E00520,F0687,2025-05-30,Utilities,Produce transportation,2367.9,Mobile Money
+E00521,F0665,2026-10-02,Packaging,Produce transportation,1949.93,Mobile Money
+E00522,F0886,2026-09-28,Marketing,Farm input purchase,311.28,Bank Transfer
+E00523,F0966,2026-06-04,Utilities,Farm promotion,1322.35,Mobile Money
+E00524,F0746,2025-03-12,Labour,Field labour payment,135.63,Bank Transfer
+E00525,F0655,2026-04-25,Utilities,Warehouse/storage fee,1492.7,Cash
+E00526,F0354,2025-03-30,Utilities,Farm promotion,2336.31,Bank Transfer
+E00527,F0900,2026-04-23,Labour,Produce transportation,952.11,Bank Transfer
+E00528,F0944,2025-01-24,Transportation,Packaging materials,1296.13,Bank Transfer
+E00529,F0992,2025-07-19,Storage,Packaging materials,607.52,Bank Transfer
+E00530,F0955,2025-03-27,Seeds,Warehouse/storage fee,1375.32,Cash
+E00531,F0642,2026-10-15,Seeds,Farm input purchase,2016.31,Cash
+E00532,F0957,2026-02-02,Storage,Produce transportation,577.38,Cash
+E00533,F0783,2026-10-08,Utilities,Packaging materials,1406.04,Bank Transfer
+E00534,F0241,2025-01-15,Transportation,Farm input purchase,918.88,Mobile Money
+E00535,F0032,2026-06-01,Utilities,Farm promotion,1882.29,Mobile Money
+E00536,F0981,2025-12-02,Seeds,Packaging materials,1769.99,Mobile Money
+E00537,F0428,2025-11-24,Packaging,Farm input purchase,1762.03,Mobile Money
+E00538,F0874,2026-09-03,Utilities,Farm input purchase,975.62,Mobile Money
+E00539,F0289,2025-02-02,Fertilizer,Farm input purchase,1518.23,Bank Transfer
+E00540,F0361,2026-10-22,Fertilizer,Packaging materials,1645.16,Cash
+E00541,F0825,2025-01-20,Marketing,Packaging materials,1717.99,Bank Transfer
+E00542,F0526,2025-09-11,Seeds,Produce transportation,1459.38,Mobile Money
+E00543,F0678,2025-04-07,Marketing,Packaging materials,2173.67,Mobile Money
+E00544,F0321,2026-01-01,Seeds,Produce transportation,659.56,Bank Transfer
+E00545,F0615,2026-02-21,Packaging,Produce transportation,186.73,Mobile Money
+E00546,F0487,2026-03-25,Packaging,Farm input purchase,2408.13,Cash
+E00547,F0932,2026-07-12,Marketing,Farm input purchase,198.8,Cash
+E00548,F0493,2026-06-09,Packaging,Warehouse/storage fee,2262.24,Bank Transfer
+E00549,F0089,2026-10-25,Packaging,Warehouse/storage fee,1550.1,Mobile Money
+E00550,F0737,2025-11-11,Labour,Field labour payment,2300.91,Mobile Money
+E00551,F0954,2025-05-03,Labour,Field labour payment,1434.14,Bank Transfer
+E00552,F0883,2025-04-19,Labour,Produce transportation,2061.47,Cash
+E00553,F0101,2025-07-12,Labour,Packaging materials,1817.16,Cash
+E00554,F0999,2026-02-26,Utilities,Packaging materials,1336.52,Mobile Money
+E00555,F0348,2025-02-07,Transportation,Packaging materials,940.14,Bank Transfer
+E00556,F0834,2026-10-30,Packaging,Farm input purchase,57.0,Cash
+E00557,F0631,2026-11-23,Packaging,Produce transportation,664.72,Bank Transfer
+E00558,F0974,2025-04-26,Utilities,Warehouse/storage fee,2381.83,Bank Transfer
+E00559,F0342,2026-06-30,Storage,Packaging materials,724.88,Cash
+E00560,F0608,2026-02-21,Labour,Warehouse/storage fee,1892.04,Cash
+E00561,F0683,2025-12-03,Transportation,Warehouse/storage fee,1295.82,Bank Transfer
+E00562,F0155,2026-05-29,Seeds,Farm promotion,805.86,Cash
+E00563,F0776,2026-02-07,Seeds,Packaging materials,2478.18,Bank Transfer
+E00564,F0144,2025-08-15,Fertilizer,Packaging materials,165.09,Bank Transfer
+E00565,F0829,2026-01-28,Storage,Packaging materials,1476.09,Cash
+E00566,F0127,2025-04-05,Labour,Field labour payment,1180.72,Cash
+E00567,F0180,2025-06-27,Utilities,Produce transportation,237.49,Mobile Money
+E00568,F0495,2026-11-12,Fertilizer,Field labour payment,574.54,Mobile Money
+E00569,F0183,2025-05-10,Marketing,Produce transportation,1750.89,Bank Transfer
+E00570,F0077,2026-02-23,Labour,Farm input purchase,315.41,Mobile Money
+E00571,F0053,2025-07-27,Seeds,Produce transportation,2012.51,Bank Transfer
+E00572,F0287,2025-11-21,Seeds,Farm promotion,1581.4,Cash
+E00573,F0491,2025-06-22,Utilities,Produce transportation,297.1,Cash
+E00574,F0045,2026-02-02,Storage,Warehouse/storage fee,752.7,Cash
+E00575,F0138,2026-01-25,Fertilizer,Produce transportation,386.09,Mobile Money
+E00576,F0612,2026-03-08,Marketing,Farm promotion,2004.12,Cash
+E00577,F0319,2025-08-04,Fertilizer,Field labour payment,1355.75,Bank Transfer
+E00578,F0758,2026-02-09,Seeds,Farm promotion,56.93,Bank Transfer
+E00579,F0841,2026-05-25,Storage,Warehouse/storage fee,1380.11,Bank Transfer
+E00580,F0031,2026-05-19,Packaging,Farm promotion,1232.87,Bank Transfer
+E00581,F0949,2026-02-01,Labour,Farm input purchase,1625.54,Cash
+E00582,F0684,2025-07-29,Marketing,Farm promotion,135.37,Bank Transfer
+E00583,F0823,2026-01-08,Utilities,Farm promotion,136.79,Mobile Money
+E00584,F0479,2026-01-11,Marketing,Field labour payment,905.95,Bank Transfer
+E00585,F0001,2026-10-27,Seeds,Packaging materials,1736.92,Bank Transfer
+E00586,F0886,2025-09-21,Utilities,Packaging materials,1683.07,Mobile Money
+E00587,F0569,2025-08-14,Fertilizer,Farm input purchase,731.75,Cash
+E00588,F0038,2026-06-09,Utilities,Packaging materials,579.37,Bank Transfer
+E00589,F0167,2026-03-21,Packaging,Packaging materials,1723.66,Mobile Money
+E00590,F0207,2025-10-26,Packaging,Field labour payment,116.43,Mobile Money
+E00591,F0376,2025-01-01,Transportation,Produce transportation,1414.12,Mobile Money
+E00592,F0443,2026-05-08,Marketing,Packaging materials,1089.04,Bank Transfer
+E00593,F0428,2026-05-31,Seeds,Farm promotion,635.76,Mobile Money
+E00594,F0869,2026-10-13,Packaging,Farm input purchase,1324.73,Cash
+E00595,F0943,2025-12-18,Fertilizer,Farm promotion,582.06,Bank Transfer
+E00596,F0679,2025-12-27,Marketing,Warehouse/storage fee,1432.59,Mobile Money
+E00597,F0634,2025-05-26,Seeds,Farm promotion,414.99,Cash
+E00598,F0865,2025-11-18,Utilities,Farm input purchase,1043.95,Mobile Money
+E00599,F0268,2025-01-02,Utilities,Packaging materials,1300.54,Bank Transfer
+E00600,F0559,2025-12-17,Packaging,Produce transportation,127.67,Bank Transfer

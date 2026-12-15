@@ -1,0 +1,13 @@
+Product_ID,Product_Name,Category,Unit,Unit_Selling_Price_GHS,Unit_Cost_GHS
+P001,Maize,Grains,kg,5.50,3.60
+P002,Rice,Grains,kg,12.00,8.20
+P003,Cassava,Root Crops,kg,3.20,1.90
+P004,Yam,Root Crops,tuber,8.00,5.10
+P005,Plantain,Fruits,bunch,18.00,11.50
+P006,Cocoa,Cash Crops,kg,32.00,23.00
+P007,Groundnuts,Legumes,kg,14.00,9.00
+P008,Cowpea,Legumes,kg,16.00,10.50
+P009,Tomatoes,Vegetables,crate,85.00,58.00
+P010,Pepper,Vegetables,kg,20.00,12.50
+P011,Onions,Vegetables,bag,150.00,112.00
+P012,Soybeans,Legumes,kg,11.00,7.20

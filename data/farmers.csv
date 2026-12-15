@@ -1,0 +1,1001 @@
+Farmer_ID,Farmer_Name,Gender,Age,Education_Level,Region,District,Years_Experience,Access_to_Credit,Agricultural_Training,Farm_Size_Ha
+F0001,Maame Osei,Female,34,No formal education,Ashanti,Mampong,15,No,Yes,2.16
+F0002,Seidu Bawa,Male,62,Senior High,Upper West,Lawra,19,Yes,No,1.35
+F0003,Fuseina Alhassan,Female,19,Tertiary,Upper East,Bawku,9,No,No,3.67
+F0004,Akua Frimpong,Female,41,Senior High,Central,Winneba,26,Yes,Yes,3.16
+F0005,Kofi Arthur,Male,60,Primary,Central,Cape Coast,18,No,Yes,0.56
+F0006,Sedinam Agbeko,Female,68,No formal education,Volta,Kpando,1,Yes,Yes,0.82
+F0007,Kwabena Sarpong,Male,31,Tertiary,Ashanti,Mampong,15,No,No,1.94
+F0008,Adiza Alhassan,Female,52,Tertiary,Upper East,Bawku,30,Yes,No,1.94
+F0009,Akwasi Boateng,Male,28,Junior High,Eastern,Akosombo,15,Yes,No,1.78
+F0010,Daniel Owusu,Male,24,Senior High,Ashanti,Obuasi,9,No,Yes,1.08
+F0011,Ayamga Imoro,Male,36,Junior High,Northern,Tamale,2,Yes,Yes,4.88
+F0012,Kwaku Amoah,Male,64,Junior High,Bono,Dormaa,26,Yes,Yes,3.73
+F0013,Mohammed Bawa,Male,54,No formal education,Upper West,Wa,34,No,Yes,2.62
+F0014,Abukari Abdul-Rahman,Male,43,No formal education,Upper West,Wa,23,Yes,No,4.96
+F0015,Humu Imoro,Female,32,Primary,Upper West,Jirapa,20,No,Yes,3.34
+F0016,Adiza Abdul-Rahman,Female,25,Senior High,Upper West,Lawra,14,No,Yes,1.5
+F0017,Iddrisu Abdul-Rahman,Male,32,Primary,Northern,Yendi,19,Yes,Yes,3.59
+F0018,Ebenezer Teye,Male,26,Primary,Greater Accra,Tema,7,No,Yes,0.61
+F0019,Dzidzor Ahiable,Female,27,Junior High,Volta,Ho,6,Yes,No,3.05
+F0020,Daniel Osei,Male,54,Primary,Central,Cape Coast,13,No,Yes,1.75
+F0021,Issah Alhassan,Male,25,Primary,Northern,Tamale,13,Yes,No,2.58
+F0022,Ebo Essien,Male,20,Junior High,Western,Takoradi,9,Yes,No,1.2
+F0023,Michael Amartey,Male,46,Junior High,Greater Accra,Ada,28,Yes,No,2.25
+F0024,Kwaku Adu,Male,33,Junior High,Bono,Dormaa,16,No,No,2.13
+F0025,Abukari Bawa,Male,42,Tertiary,Upper West,Lawra,6,No,No,1.95
+F0026,Rahinatu Seidu,Female,25,Primary,Upper East,Bolgatanga,11,No,No,1.89
+F0027,Kwaku Essien,Male,29,Tertiary,Central,Cape Coast,12,No,Yes,2.48
+F0028,Dela Amenyo,Female,41,Tertiary,Volta,Ho,20,No,Yes,2.24
+F0029,Abukari Yakubu,Male,54,Senior High,Northern,Yendi,21,No,No,3.69
+F0030,Gifty Gyamfi,Female,39,Junior High,Central,Mankessim,26,No,Yes,2.33
+F0031,Daniel Antwi,Male,46,Junior High,Central,Mankessim,12,No,Yes,6.51
+F0032,Joseph Adu,Male,45,Junior High,Eastern,Koforidua,34,Yes,No,1.41
+F0033,Joseph Frimpong,Male,32,Senior High,Ashanti,Obuasi,4,No,Yes,1.32
+F0034,Mahama Yakubu,Male,32,No formal education,Northern,Tamale,15,No,Yes,1.77
+F0035,Edinam Dogbe,Female,40,Tertiary,Volta,Ho,10,Yes,No,2.6
+F0036,Ebo Arthur,Male,19,Junior High,Ashanti,Obuasi,8,Yes,Yes,3.54
+F0037,Afi Ametepe,Female,54,Senior High,Volta,Kpando,4,Yes,No,1.68
+F0038,Elinam Klutse,Female,50,Junior High,Volta,Ho,25,No,Yes,1.09
+F0039,Joseph Acheampong,Male,34,No formal education,Eastern,Nkawkaw,5,Yes,No,1.1
+F0040,Humu Alhassan,Female,37,Junior High,Upper East,Navrongo,3,No,No,3.46
+F0041,Dede Okine,Female,35,Junior High,Greater Accra,Ada,24,No,Yes,1.69
+F0042,Seidu Iddrisu,Male,52,Junior High,Upper West,Lawra,24,No,Yes,3.49
+F0043,Atinga Seidu,Male,58,Primary,Upper West,Jirapa,28,Yes,Yes,1.69
+F0044,Yaw Quansah,Male,23,Primary,Western,Tarkwa,9,No,Yes,2.07
+F0045,Mercy Owusu,Female,39,Junior High,Ashanti,Obuasi,26,No,Yes,1.93
+F0046,Abena Essien,Female,18,Junior High,Bono,Sunyani,5,Yes,No,2.67
+F0047,Maame Antwi,Female,41,Tertiary,Central,Cape Coast,27,Yes,Yes,3.04
+F0048,Elorm Tsikata,Male,31,Primary,Volta,Keta,18,Yes,No,2.06
+F0049,Abukari Tahiru,Male,35,Primary,Upper East,Navrongo,23,Yes,Yes,3.52
+F0050,Humu Haruna,Female,42,Primary,Upper West,Wa,23,No,No,2.62
+F0051,Sulemana Alhassan,Male,35,Junior High,Upper West,Jirapa,21,No,Yes,3.0
+F0052,Dede Ankrah,Female,38,Junior High,Greater Accra,Tema,20,No,Yes,1.58
+F0053,Gifty Bonsu,Female,58,Senior High,Western,Tarkwa,31,No,No,0.75
+F0054,Abena Owusu,Female,60,Tertiary,Central,Winneba,5,No,Yes,1.49
+F0055,Araba Danso,Female,18,Primary,Central,Cape Coast,1,No,No,1.36
+F0056,Samuel Gyamfi,Male,38,Senior High,Ashanti,Mampong,7,No,Yes,1.23
+F0057,Yakubu Abdul-Rahman,Male,62,No formal education,Northern,Yendi,18,Yes,Yes,2.44
+F0058,Akweley Ashong,Female,46,Primary,Greater Accra,Ada,26,No,Yes,2.65
+F0059,Fuseini Imoro,Male,28,Junior High,Upper West,Jirapa,15,Yes,No,1.5
+F0060,Alhassan Tahiru,Male,49,No formal education,Upper East,Bolgatanga,22,No,Yes,4.18
+F0061,Kofi Agyeman,Male,25,Junior High,Bono,Dormaa,11,No,Yes,0.85
+F0062,Atinga Mahama,Male,19,Senior High,Upper West,Lawra,3,No,Yes,2.06
+F0063,Yaa Nkrumah,Female,51,Senior High,Western,Takoradi,40,Yes,Yes,1.98
+F0064,Akwasi Opoku,Male,45,Junior High,Bono,Dormaa,1,No,Yes,3.33
+F0065,Comfort Quansah,Female,58,Junior High,Central,Winneba,2,Yes,No,2.76
+F0066,Kwabena Appiah,Male,36,Junior High,Western,Tarkwa,22,No,Yes,2.9
+F0067,Grace Opoku,Female,63,No formal education,Bono,Dormaa,1,Yes,No,1.9
+F0068,Fiifi Osei,Male,40,No formal education,Western,Tarkwa,8,No,Yes,1.36
+F0069,Mercy Essien,Female,57,Senior High,Ashanti,Ejura,29,No,Yes,3.01
+F0070,Esi Bonsu,Female,23,Tertiary,Central,Cape Coast,11,Yes,Yes,1.6
+F0071,Mohammed Dawuni,Male,23,No formal education,Upper West,Lawra,3,Yes,Yes,1.17
+F0072,Nortey Annang,Male,59,Junior High,Greater Accra,Accra,36,No,Yes,0.55
+F0073,Yaw Boateng,Male,62,Senior High,Central,Winneba,28,Yes,Yes,1.04
+F0074,Tettey Amartey,Male,67,Senior High,Greater Accra,Tema,11,Yes,Yes,1.46
+F0075,Iddrisu Bawa,Male,35,Junior High,Upper East,Bawku,20,Yes,No,2.55
+F0076,Efua Mensah,Female,19,Junior High,Central,Cape Coast,1,Yes,Yes,2.72
+F0077,Isaac Adu,Male,69,Senior High,Western,Axim,37,No,Yes,1.39
+F0078,Kwadwo Ofori,Male,49,Senior High,Eastern,Koforidua,7,No,Yes,1.98
+F0079,Mahama Abdul-Rahman,Male,31,Primary,Northern,Yendi,11,Yes,Yes,4.19
+F0080,Ayishetu Sumani,Female,58,Tertiary,Upper East,Navrongo,14,No,No,1.94
+F0081,Adjoa Baffour,Female,65,No formal education,Bono,Dormaa,16,Yes,Yes,3.08
+F0082,Nana Osei,Male,33,Senior High,Central,Winneba,17,Yes,No,1.21
+F0083,Prince Teye,Male,58,No formal education,Greater Accra,Ada,33,No,Yes,0.87
+F0084,Delali Adzaho,Male,59,Primary,Volta,Keta,25,Yes,Yes,1.43
+F0085,Baba Abdul-Rahman,Male,44,No formal education,Upper East,Bolgatanga,25,No,No,1.14
+F0086,Sulemana Dawuni,Male,51,Junior High,Upper West,Lawra,40,No,Yes,3.38
+F0087,Samuel Opoku,Male,32,Primary,Ashanti,Mampong,21,No,No,1.36
+F0088,Kwaku Quansah,Male,67,Primary,Western,Axim,11,No,Yes,1.81
+F0089,Mohammed Sumani,Male,70,Junior High,Upper West,Jirapa,7,Yes,No,3.36
+F0090,Selorm Kpodo,Male,69,Junior High,Volta,Ho,15,Yes,Yes,2.35
+F0091,Abena Agyeman,Female,57,Senior High,Central,Mankessim,30,Yes,Yes,2.68
+F0092,Kwami Dogbe,Male,20,Tertiary,Volta,Keta,2,No,No,1.7
+F0093,Akpene Tsikata,Female,37,Senior High,Volta,Kpando,19,No,Yes,1.4
+F0094,Akosua Asante,Female,41,Primary,Western,Tarkwa,22,Yes,Yes,1.72
+F0095,Selorm Adzaho,Male,68,Primary,Volta,Ho,44,Yes,No,0.65
+F0096,Yaa Essien,Female,46,Tertiary,Eastern,Koforidua,4,Yes,No,0.76
+F0097,Ama Boateng,Female,46,No formal education,Eastern,Akosombo,8,No,No,0.81
+F0098,Ayamga Yakubu,Male,25,Junior High,Upper East,Navrongo,6,No,No,1.29
+F0099,Abukari Sumani,Male,60,Tertiary,Upper East,Bolgatanga,11,No,No,2.97
+F0100,Korkor Aryee,Female,35,Tertiary,Greater Accra,Tema,2,No,No,0.63
+F0101,Enyonam Tsikata,Female,22,Junior High,Volta,Keta,4,Yes,No,1.43
+F0102,Patience Ashong,Female,70,Senior High,Greater Accra,Tema,39,No,Yes,2.35
+F0103,Kwami Amenyo,Male,28,Junior High,Volta,Kpando,8,No,Yes,1.45
+F0104,Joseph Quansah,Male,18,Senior High,Ashanti,Kumasi,1,Yes,No,2.8
+F0105,Zenabu Mahama,Female,22,No formal education,Upper West,Wa,8,No,No,1.44
+F0106,Alhassan Iddrisu,Male,41,Primary,Upper West,Wa,16,Yes,Yes,2.23
+F0107,Memunatu Yahaya,Female,23,Junior High,Upper West,Wa,7,No,Yes,1.43
+F0108,Mariama Yahaya,Female,62,Primary,Upper East,Navrongo,24,No,Yes,1.91
+F0109,Fiifi Quansah,Male,45,Senior High,Central,Winneba,13,No,Yes,2.98
+F0110,Talata Yahaya,Female,35,Junior High,Upper West,Wa,14,No,No,0.89
+F0111,Afua Arthur,Female,18,Tertiary,Eastern,Nkawkaw,2,Yes,Yes,2.34
+F0112,Abdulai Yakubu,Male,43,Senior High,Upper West,Wa,21,No,No,2.91
+F0113,Issah Seidu,Male,26,Junior High,Northern,Tamale,15,No,No,2.02
+F0114,Yaw Bonsu,Male,69,Senior High,Central,Cape Coast,23,No,No,0.76
+F0115,Issah Dawuni,Male,33,Primary,Northern,Tamale,19,No,Yes,3.01
+F0116,Fuseina Haruna,Female,43,Junior High,Northern,Yendi,13,Yes,No,2.1
+F0117,Abena Bonsu,Female,18,Primary,Ashanti,Mampong,4,No,No,2.07
+F0118,Ayitey Okine,Male,24,Senior High,Greater Accra,Tema,11,No,No,1.09
+F0119,Adjoa Appiah,Female,28,Senior High,Eastern,Akosombo,10,Yes,Yes,4.71
+F0120,Lartey Adjei,Male,20,Tertiary,Greater Accra,Tema,8,No,Yes,0.94
+F0121,Akwasi Essien,Male,56,Senior High,Central,Cape Coast,24,No,No,0.97
+F0122,Azara Haruna,Female,68,Tertiary,Upper East,Bolgatanga,32,No,Yes,2.61
+F0123,Mohammed Yakubu,Male,70,Primary,Upper East,Bolgatanga,28,No,Yes,2.67
+F0124,Adwoa Amoah,Female,32,Tertiary,Central,Cape Coast,1,Yes,No,4.07
+F0125,Seyram Gbedemah,Male,59,Junior High,Volta,Kpando,4,No,No,2.97
+F0126,Baba Haruna,Male,44,Junior High,Northern,Savelugu,6,Yes,Yes,3.57
+F0127,Akwasi Agyeman,Male,20,Junior High,Ashanti,Mampong,8,No,Yes,4.33
+F0128,Issah Tahiru,Male,22,Junior High,Upper West,Jirapa,9,No,Yes,1.23
+F0129,Yakubu Yahaya,Male,47,Primary,Northern,Yendi,14,No,No,1.96
+F0130,Abdulai Abdul-Rahman,Male,40,Primary,Upper East,Bawku,21,No,No,1.34
+F0131,Sulemana Mahama,Male,18,No formal education,Northern,Yendi,5,No,Yes,2.28
+F0132,Iddrisu Yahaya,Male,67,Junior High,Northern,Savelugu,37,No,Yes,1.26
+F0133,Adjoa Addo,Female,56,Tertiary,Ashanti,Mampong,36,Yes,Yes,2.63
+F0134,Atinga Dawuni,Male,44,Junior High,Northern,Savelugu,27,No,Yes,2.52
+F0135,Baba Seidu,Male,70,Junior High,Upper West,Jirapa,1,No,No,1.04
+F0136,Adjoa Boateng,Female,69,Junior High,Western,Takoradi,22,Yes,Yes,0.98
+F0137,Iddrisu Alhassan,Male,69,Junior High,Upper East,Navrongo,26,No,Yes,2.82
+F0138,Akwasi Quansah,Male,31,Primary,Ashanti,Ejura,18,No,Yes,2.98
+F0139,Adwoa Antwi,Female,64,Senior High,Western,Axim,11,No,Yes,5.96
+F0140,Kwesi Quansah,Male,44,Primary,Central,Mankessim,14,No,No,10.34
+F0141,Ama Quansah,Female,56,Senior High,Bono,Dormaa,9,Yes,No,3.0
+F0142,Emmanuel Danso,Male,63,Senior High,Eastern,Nkawkaw,35,No,No,0.99
+F0143,Kwabena Gyamfi,Male,26,Junior High,Eastern,Akosombo,3,Yes,Yes,0.5
+F0144,Kwaku Opoku,Male,41,Senior High,Central,Winneba,7,Yes,No,2.11
+F0145,Adwoa Quansah,Female,24,Primary,Bono,Sunyani,11,No,Yes,1.44
+F0146,Dzidzor Gbedemah,Female,32,Tertiary,Volta,Keta,14,Yes,No,1.4
+F0147,Nana Boateng,Male,39,Senior High,Ashanti,Obuasi,23,Yes,No,1.25
+F0148,Samuel Addo,Male,63,Senior High,Eastern,Akosombo,21,No,Yes,1.65
+F0149,Kodzo Klutse,Male,63,Senior High,Volta,Kpando,13,No,No,3.41
+F0150,Kwabena Nkrumah,Male,38,Senior High,Ashanti,Mampong,15,Yes,Yes,1.98
+F0151,Dzidzor Dogbe,Female,35,Tertiary,Volta,Keta,9,Yes,No,1.64
+F0152,Yaw Mensah,Male,46,Junior High,Eastern,Nkawkaw,18,No,Yes,0.97
+F0153,Yaa Adu,Female,66,Senior High,Bono,Berekum,7,No,Yes,0.86
+F0154,Grace Danso,Female,69,Senior High,Eastern,Akosombo,37,No,Yes,1.34
+F0155,Yaw Baffour,Male,30,Junior High,Central,Cape Coast,20,No,Yes,1.74
+F0156,Talata Imoro,Female,27,Tertiary,Upper East,Bawku,12,Yes,Yes,6.76
+F0157,Akweley Aryee,Female,55,Junior High,Greater Accra,Accra,33,No,Yes,1.17
+F0158,Asibi Seidu,Female,33,Junior High,Northern,Savelugu,11,Yes,No,5.19
+F0159,Fuseini Zakaria,Male,28,No formal education,Northern,Yendi,7,No,Yes,2.13
+F0160,Issah Iddrisu,Male,19,Primary,Upper West,Jirapa,4,Yes,Yes,1.24
+F0161,Ama Mensah,Female,39,Senior High,Bono,Berekum,3,No,No,1.31
+F0162,Atinga Yahaya,Male,38,Junior High,Upper East,Bawku,25,Yes,No,1.51
+F0163,Kwaku Arthur,Male,47,Junior High,Central,Winneba,29,No,Yes,6.46
+F0164,Yaa Sarpong,Female,28,Primary,Central,Mankessim,8,Yes,Yes,1.1
+F0165,Adwoa Agyeman,Female,55,Junior High,Central,Mankessim,29,No,No,2.98
+F0166,Selorm Ahiable,Male,54,Senior High,Volta,Ho,19,Yes,No,1.05
+F0167,Kwesi Acheampong,Male,42,Tertiary,Western,Takoradi,27,Yes,Yes,3.15
+F0168,Ebenezer Annang,Male,27,No formal education,Greater Accra,Tema,17,Yes,No,1.36
+F0169,Nana Ofori,Male,44,Junior High,Western,Axim,18,No,Yes,1.64
+F0170,Mercy Osei,Female,53,Junior High,Ashanti,Mampong,42,No,Yes,1.76
+F0171,Naa Narh,Female,37,Junior High,Greater Accra,Tema,10,No,No,0.73
+F0172,Emmanuel Addo,Male,31,Junior High,Ashanti,Obuasi,1,No,No,2.35
+F0173,Samata Imoro,Female,44,Junior High,Upper West,Jirapa,5,No,No,1.92
+F0174,Ayamga Dawuni,Male,36,Junior High,Upper West,Wa,18,Yes,Yes,1.21
+F0175,Issah Sumani,Male,39,Junior High,Upper East,Bolgatanga,6,No,Yes,1.09
+F0176,Yaw Essien,Male,36,Junior High,Central,Mankessim,22,No,Yes,2.0
+F0177,Issah Abdul-Rahman,Male,34,Junior High,Upper West,Wa,19,No,Yes,6.5
+F0178,Akweley Adjei,Female,55,Senior High,Greater Accra,Accra,36,No,Yes,1.19
+F0179,Afua Baffour,Female,42,Senior High,Bono,Sunyani,18,No,Yes,2.18
+F0180,Lariba Iddrisu,Female,42,Junior High,Northern,Tamale,14,No,Yes,3.42
+F0181,Kwadwo Osei,Male,52,Senior High,Bono,Berekum,21,No,No,5.12
+F0182,Akweley Tagoe,Female,37,Senior High,Greater Accra,Ada,25,Yes,Yes,1.23
+F0183,Akua Essien,Female,23,Primary,Central,Winneba,3,No,Yes,1.41
+F0184,Fuseina Seidu,Female,63,Junior High,Upper East,Bawku,15,No,No,4.54
+F0185,Gifty Asante,Female,20,Primary,Central,Mankessim,2,No,Yes,2.33
+F0186,Kofi Amoah,Male,48,Senior High,Central,Cape Coast,37,No,No,4.52
+F0187,Kaikai Ankrah,Female,32,Primary,Greater Accra,Accra,22,Yes,Yes,1.21
+F0188,Kofi Asante,Male,29,Senior High,Western,Tarkwa,4,Yes,Yes,0.86
+F0189,Grace Essien,Female,20,Primary,Eastern,Nkawkaw,7,Yes,No,0.79
+F0190,Kwame Boateng,Male,65,Junior High,Western,Takoradi,2,No,No,4.85
+F0191,Sulemana Seidu,Male,40,Tertiary,Upper East,Bawku,22,Yes,No,6.58
+F0192,Humu Zakaria,Female,36,Junior High,Upper East,Bolgatanga,4,No,No,2.1
+F0193,Abukari Zakaria,Male,57,Senior High,Upper East,Bolgatanga,26,No,Yes,1.86
+F0194,Kwesi Bonsu,Male,20,Tertiary,Western,Axim,5,No,No,4.33
+F0195,Fiifi Addo,Male,47,Senior High,Bono,Berekum,34,Yes,No,1.2
+F0196,Gifty Arthur,Female,44,Primary,Ashanti,Obuasi,25,No,No,1.05
+F0197,Efua Bonsu,Female,47,Senior High,Western,Axim,14,Yes,Yes,2.65
+F0198,Ebenezer Narh,Male,24,No formal education,Greater Accra,Ada,2,No,Yes,0.85
+F0199,Esi Essien,Female,68,Junior High,Western,Axim,11,Yes,No,1.79
+F0200,Kwesi Addo,Male,30,Senior High,Bono,Berekum,20,Yes,Yes,2.12
+F0201,Yaw Sarpong,Male,53,Senior High,Western,Axim,31,Yes,Yes,2.2
+F0202,Joseph Antwi,Male,57,Junior High,Bono,Berekum,13,No,Yes,5.44
+F0203,Akwasi Sarpong,Male,36,Junior High,Central,Winneba,12,Yes,Yes,1.9
+F0204,Alhassan Yakubu,Male,24,Senior High,Upper East,Navrongo,6,No,Yes,3.44
+F0205,Araba Asante,Female,33,Senior High,Central,Mankessim,1,No,Yes,0.53
+F0206,Yaa Bonsu,Female,60,Junior High,Eastern,Akosombo,23,No,Yes,1.75
+F0207,Yakubu Iddrisu,Male,66,Tertiary,Upper West,Jirapa,45,Yes,Yes,1.52
+F0208,Joseph Amoah,Male,67,Primary,Bono,Dormaa,10,Yes,No,1.13
+F0209,Akua Opoku,Female,29,Primary,Eastern,Koforidua,1,No,Yes,1.06
+F0210,Asibi Tahiru,Female,50,Senior High,Upper West,Lawra,1,Yes,Yes,2.06
+F0211,Kwadwo Gyamfi,Male,26,Tertiary,Eastern,Nkawkaw,7,No,Yes,3.12
+F0212,Fuseini Yahaya,Male,55,Primary,Upper West,Lawra,1,Yes,Yes,1.14
+F0213,Seidu Zakaria,Male,40,Primary,Upper West,Jirapa,23,No,No,2.57
+F0214,Comfort Antwi,Female,55,Primary,Central,Winneba,7,Yes,No,1.35
+F0215,Adiza Yakubu,Female,54,Senior High,Upper West,Wa,12,No,Yes,2.07
+F0216,Emmanuel Antwi,Male,70,Primary,Eastern,Koforidua,12,Yes,Yes,3.29
+F0217,Abena Nkrumah,Female,43,Junior High,Ashanti,Obuasi,28,No,Yes,2.49
+F0218,Emmanuel Mensah,Male,36,Tertiary,Ashanti,Obuasi,9,Yes,Yes,4.02
+F0219,Nana Essien,Male,45,No formal education,Central,Winneba,12,No,Yes,1.64
+F0220,Grace Addo,Female,26,Junior High,Bono,Berekum,11,No,Yes,1.54
+F0221,Linda Quaye,Female,23,Junior High,Greater Accra,Tema,4,Yes,Yes,0.94
+F0222,Araba Arthur,Female,45,Senior High,Central,Mankessim,30,Yes,No,2.08
+F0223,Dramani Haruna,Male,61,Junior High,Upper West,Lawra,18,Yes,Yes,2.8
+F0224,Akwasi Asante,Male,46,Junior High,Eastern,Nkawkaw,15,Yes,Yes,0.94
+F0225,Memunatu Mahama,Female,59,Primary,Upper West,Jirapa,24,Yes,Yes,2.66
+F0226,Fiifi Owusu,Male,27,Senior High,Western,Axim,2,No,Yes,2.06
+F0227,Kokou Dogbe,Male,41,Senior High,Volta,Ho,1,No,Yes,8.15
+F0228,Mahama Haruna,Male,50,Primary,Northern,Savelugu,31,Yes,Yes,8.88
+F0229,Fuseini Salifu,Male,36,Junior High,Northern,Tamale,13,No,Yes,1.73
+F0230,Dromo Teye,Female,18,Tertiary,Greater Accra,Accra,7,Yes,Yes,0.91
+F0231,Esi Opoku,Female,21,No formal education,Central,Winneba,7,No,No,0.75
+F0232,Elikem Amegashie,Male,67,Primary,Volta,Kpando,32,Yes,No,1.26
+F0233,Maame Boateng,Female,50,Junior High,Ashanti,Mampong,20,No,Yes,2.18
+F0234,Fuseini Sumani,Male,32,Primary,Upper West,Lawra,17,No,Yes,5.2
+F0235,Abena Ofori,Female,31,Primary,Central,Mankessim,16,Yes,No,1.16
+F0236,Fuseina Bawa,Female,20,Junior High,Upper West,Jirapa,8,Yes,No,1.7
+F0237,Memunatu Haruna,Female,68,Primary,Upper East,Bolgatanga,38,Yes,Yes,0.65
+F0238,Fiifi Boateng,Male,23,Junior High,Central,Cape Coast,2,No,Yes,1.63
+F0239,Efua Boateng,Female,58,Senior High,Western,Takoradi,13,No,Yes,0.95
+F0240,Salamatu Salifu,Female,30,Junior High,Upper East,Bolgatanga,19,No,No,1.7
+F0241,Tetteh Odoi,Male,35,No formal education,Greater Accra,Tema,23,No,Yes,0.64
+F0242,Azara Sumani,Female,32,Senior High,Northern,Savelugu,21,No,Yes,2.72
+F0243,Esi Baffour,Female,61,Primary,Ashanti,Mampong,12,No,Yes,0.63
+F0244,Ayishetu Abdul-Rahman,Female,19,Senior High,Upper East,Bawku,4,No,Yes,0.97
+F0245,Azara Yahaya,Female,36,Junior High,Upper East,Navrongo,25,No,Yes,8.4
+F0246,Efua Asante,Female,32,Senior High,Ashanti,Mampong,21,Yes,No,0.83
+F0247,Fuseini Mahama,Male,32,Primary,Upper West,Lawra,7,No,Yes,1.3
+F0248,Akosua Appiah,Female,28,Primary,Central,Mankessim,9,Yes,Yes,5.42
+F0249,Iddrisu Dawuni,Male,66,Junior High,Upper West,Wa,19,Yes,Yes,14.4
+F0250,Ebo Danso,Male,38,No formal education,Ashanti,Mampong,11,No,No,0.89
+F0251,Adoley Okine,Female,40,Primary,Greater Accra,Accra,16,Yes,Yes,0.87
+F0252,Adwoa Acheampong,Female,38,Senior High,Central,Mankessim,26,Yes,Yes,2.21
+F0253,Akweley Okine,Female,69,Senior High,Greater Accra,Accra,35,Yes,Yes,3.05
+F0254,Kwame Mensah,Male,35,No formal education,Western,Axim,3,No,No,1.0
+F0255,Amina Zakaria,Female,36,Tertiary,Upper East,Bawku,10,No,No,2.02
+F0256,Ebenezer Odoi,Male,35,Senior High,Greater Accra,Accra,10,Yes,No,1.72
+F0257,Mohammed Salifu,Male,35,Senior High,Upper East,Bolgatanga,11,Yes,No,3.04
+F0258,Michael Kotey,Male,22,Senior High,Greater Accra,Tema,1,No,Yes,0.86
+F0259,Michael Odoi,Male,50,Senior High,Greater Accra,Tema,7,No,Yes,1.0
+F0260,Issah Salifu,Male,19,Junior High,Northern,Savelugu,9,Yes,Yes,1.26
+F0261,Asibi Sumani,Female,29,Senior High,Upper West,Wa,10,No,No,2.18
+F0262,Akuyea Ankrah,Female,28,Tertiary,Greater Accra,Ada,5,No,No,0.92
+F0263,Maame Agyeman,Female,33,No formal education,Eastern,Nkawkaw,14,Yes,Yes,2.07
+F0264,Yaw Opoku,Male,58,Primary,Bono,Dormaa,44,No,No,1.68
+F0265,Emmanuel Owusu,Male,49,No formal education,Bono,Sunyani,24,No,Yes,3.11
+F0266,Ayamga Iddrisu,Male,70,Tertiary,Northern,Tamale,27,No,Yes,5.29
+F0267,Esi Sarpong,Female,36,Junior High,Central,Cape Coast,25,Yes,Yes,1.98
+F0268,Kwadwo Owusu,Male,67,Senior High,Western,Tarkwa,19,No,No,2.22
+F0269,Alhassan Bawa,Male,20,Senior High,Upper East,Navrongo,2,No,No,2.42
+F0270,Ayamga Sumani,Male,44,Tertiary,Northern,Tamale,27,No,Yes,2.88
+F0271,Ebo Baffour,Male,60,Primary,Eastern,Nkawkaw,14,No,No,1.17
+F0272,Araba Owusu,Female,46,Senior High,Ashanti,Kumasi,3,No,No,2.18
+F0273,Akweley Amartey,Female,67,Tertiary,Greater Accra,Ada,26,No,No,1.02
+F0274,Joseph Mensah,Male,34,No formal education,Bono,Dormaa,5,No,No,8.22
+F0275,Esi Frimpong,Female,19,Senior High,Central,Winneba,4,Yes,Yes,4.63
+F0276,Maame Essien,Female,59,Junior High,Central,Winneba,10,Yes,No,2.27
+F0277,Maame Amoah,Female,21,Senior High,Central,Mankessim,4,Yes,No,1.14
+F0278,Fuseina Dawuni,Female,58,Junior High,Upper West,Lawra,37,No,No,1.29
+F0279,Ebo Agyeman,Male,56,Primary,Ashanti,Kumasi,23,Yes,Yes,3.68
+F0280,Emmanuel Appiah,Male,62,Primary,Ashanti,Mampong,25,No,No,2.11
+F0281,Ama Antwi,Female,43,No formal education,Eastern,Akosombo,30,Yes,No,2.4
+F0282,Comfort Boateng,Female,65,No formal education,Central,Winneba,13,Yes,Yes,0.63
+F0283,Issah Bawa,Male,27,Junior High,Upper East,Bawku,4,No,No,4.08
+F0284,Kwesi Amoah,Male,41,Junior High,Central,Winneba,2,Yes,Yes,2.36
+F0285,Kofi Opoku,Male,24,Primary,Central,Mankessim,6,No,Yes,0.92
+F0286,Kwame Acheampong,Male,58,Senior High,Bono,Sunyani,37,Yes,Yes,1.76
+F0287,Adoley Aryee,Female,55,Senior High,Greater Accra,Ada,30,No,No,1.27
+F0288,Rahinatu Alhassan,Female,60,Junior High,Northern,Tamale,8,Yes,No,2.97
+F0289,Ayamga Haruna,Male,58,Tertiary,Northern,Tamale,20,No,Yes,2.42
+F0290,Yaw Gyamfi,Male,34,Junior High,Central,Mankessim,3,No,No,1.69
+F0291,Elorm Dzokoto,Male,21,Senior High,Volta,Ho,1,Yes,Yes,1.55
+F0292,Samuel Antwi,Male,67,No formal education,Eastern,Akosombo,35,Yes,Yes,1.97
+F0293,Isaac Osei,Male,44,Senior High,Bono,Berekum,13,Yes,No,5.66
+F0294,Araba Nkrumah,Female,23,Tertiary,Western,Takoradi,1,No,No,0.39
+F0295,Humu Bawa,Female,67,Senior High,Northern,Savelugu,11,No,No,2.5
+F0296,Talata Salifu,Female,70,Junior High,Northern,Yendi,18,Yes,No,3.2
+F0297,Dela Ametepe,Female,41,Junior High,Volta,Ho,13,No,No,2.15
+F0298,Mercy Nkrumah,Female,58,Junior High,Central,Winneba,12,No,Yes,1.44
+F0299,Yaw Arthur,Male,19,Senior High,Eastern,Nkawkaw,8,No,Yes,0.63
+F0300,Ama Gyamfi,Female,22,Senior High,Ashanti,Kumasi,8,No,Yes,2.19
+F0301,Ama Owusu,Female,32,Tertiary,Western,Axim,6,No,No,5.07
+F0302,Elikem Fiagbe,Male,52,Junior High,Volta,Keta,14,No,No,0.72
+F0303,Emmanuel Asante,Male,25,No formal education,Ashanti,Obuasi,11,No,No,3.02
+F0304,Mawusi Avornyo,Female,19,Junior High,Volta,Kpando,9,Yes,Yes,1.48
+F0305,Sulemana Zakaria,Male,53,No formal education,Northern,Yendi,41,Yes,Yes,2.78
+F0306,Nii Aryee,Male,58,Primary,Greater Accra,Ada,14,Yes,No,0.57
+F0307,Kwame Danso,Male,57,Primary,Western,Takoradi,25,No,No,1.47
+F0308,Iddrisu Tahiru,Male,60,Senior High,Northern,Tamale,10,Yes,Yes,6.28
+F0309,Esi Mensah,Female,60,Primary,Western,Tarkwa,35,No,Yes,2.55
+F0310,Armah Adjei,Male,49,Primary,Greater Accra,Ada,15,No,Yes,3.05
+F0311,Asibi Zakaria,Female,45,No formal education,Upper East,Bawku,13,No,Yes,4.74
+F0312,Dramani Zakaria,Male,63,Senior High,Upper East,Bawku,4,No,Yes,3.05
+F0313,Tetteh Aryee,Male,36,Senior High,Greater Accra,Ada,23,Yes,Yes,3.08
+F0314,Gifty Ofori,Female,23,No formal education,Eastern,Akosombo,8,No,No,2.34
+F0315,Efua Nkrumah,Female,57,No formal education,Eastern,Akosombo,41,Yes,Yes,2.96
+F0316,Atinga Yakubu,Male,32,Junior High,Upper East,Bolgatanga,19,No,Yes,1.96
+F0317,Mohammed Tahiru,Male,69,Primary,Upper West,Lawra,31,No,Yes,2.62
+F0318,Zenabu Salifu,Female,39,Junior High,Upper West,Jirapa,15,No,No,1.66
+F0319,Samuel Boateng,Male,63,Junior High,Bono,Berekum,25,No,Yes,4.24
+F0320,Mohammed Mahama,Male,20,Tertiary,Upper West,Jirapa,3,Yes,Yes,1.24
+F0321,Kofi Baffour,Male,52,Primary,Western,Takoradi,10,No,Yes,2.88
+F0322,Michael Aryee,Male,41,Senior High,Greater Accra,Accra,10,No,No,0.96
+F0323,Humu Iddrisu,Female,42,No formal education,Upper East,Bawku,13,No,No,4.73
+F0324,Isaac Owusu,Male,32,Tertiary,Bono,Dormaa,5,Yes,Yes,3.67
+F0325,Akua Bonsu,Female,69,Tertiary,Bono,Dormaa,22,Yes,Yes,6.98
+F0326,Kwesi Gyamfi,Male,38,Senior High,Eastern,Koforidua,14,No,Yes,2.79
+F0327,Gifty Acheampong,Female,63,Junior High,Eastern,Akosombo,12,Yes,No,0.7
+F0328,Ebo Addo,Male,40,Primary,Ashanti,Kumasi,21,No,No,1.73
+F0329,Akweley Odoi,Female,20,Senior High,Greater Accra,Ada,7,No,Yes,0.53
+F0330,Lariba Alhassan,Female,64,Senior High,Northern,Yendi,11,No,Yes,2.11
+F0331,Iddrisu Mahama,Male,27,Primary,Northern,Yendi,12,Yes,No,7.13
+F0332,Kwabena Quansah,Male,32,Junior High,Western,Axim,19,No,No,2.64
+F0333,Joseph Boateng,Male,63,Junior High,Western,Tarkwa,16,Yes,Yes,1.18
+F0334,Seyram Amegashie,Male,65,Senior High,Volta,Kpando,10,No,Yes,0.98
+F0335,Joseph Ofori,Male,66,Senior High,Central,Mankessim,16,No,Yes,1.84
+F0336,Kodzo Kpodo,Male,40,Senior High,Volta,Kpando,6,Yes,No,0.87
+F0337,Adwoa Boateng,Female,58,Senior High,Bono,Berekum,44,Yes,No,1.56
+F0338,Kwabena Osei,Male,35,Primary,Western,Takoradi,18,Yes,No,2.17
+F0339,Fiifi Frimpong,Male,57,Junior High,Eastern,Akosombo,5,No,No,3.6
+F0340,Yaa Baffour,Female,44,No formal education,Bono,Berekum,26,No,Yes,3.37
+F0341,Talata Bawa,Female,20,Senior High,Upper East,Bawku,2,Yes,Yes,0.59
+F0342,Fiifi Asante,Male,40,Junior High,Eastern,Koforidua,17,Yes,Yes,2.16
+F0343,Dramani Dawuni,Male,42,Junior High,Upper East,Bolgatanga,26,No,No,2.44
+F0344,Sulemana Sumani,Male,31,Primary,Northern,Yendi,14,Yes,No,3.69
+F0345,Kwame Appiah,Male,37,Primary,Bono,Sunyani,7,No,Yes,6.17
+F0346,Kwame Quansah,Male,44,Junior High,Eastern,Akosombo,14,No,Yes,0.52
+F0347,Joseph Opoku,Male,20,Primary,Bono,Dormaa,2,No,No,1.64
+F0348,Adjoa Opoku,Female,26,No formal education,Bono,Dormaa,16,No,No,3.34
+F0349,Ayorkor Lamptey,Female,58,Senior High,Greater Accra,Ada,42,No,No,0.42
+F0350,Ayorkor Quaye,Female,36,Junior High,Greater Accra,Tema,1,No,Yes,2.62
+F0351,Yakubu Haruna,Male,50,Junior High,Northern,Tamale,36,Yes,No,3.59
+F0352,Nana Opoku,Male,47,Junior High,Ashanti,Ejura,18,Yes,No,2.99
+F0353,Akua Agyeman,Female,47,Senior High,Eastern,Nkawkaw,17,No,No,1.28
+F0354,Ama Nkrumah,Female,39,Primary,Central,Winneba,15,Yes,No,2.93
+F0355,Ebo Ofori,Male,43,Senior High,Bono,Sunyani,20,No,No,4.44
+F0356,Comfort Opoku,Female,61,Tertiary,Bono,Berekum,26,No,No,2.69
+F0357,Richard Lamptey,Male,69,Senior High,Greater Accra,Tema,14,No,No,1.24
+F0358,Dzifa Ametepe,Male,31,Junior High,Volta,Ho,13,Yes,Yes,2.12
+F0359,Daniel Ofori,Male,53,Senior High,Ashanti,Kumasi,40,No,Yes,1.07
+F0360,Talata Abdul-Rahman,Female,69,Junior High,Upper West,Jirapa,3,No,No,2.31
+F0361,Senyo Amenyo,Male,18,Junior High,Volta,Ho,3,Yes,No,1.64
+F0362,Abla Avornyo,Female,59,Junior High,Volta,Ho,34,No,Yes,2.27
+F0363,Yaw Amoah,Male,44,Primary,Eastern,Nkawkaw,1,No,Yes,3.28
+F0364,Enyonam Gbedemah,Female,69,No formal education,Volta,Ho,8,No,No,0.95
+F0365,Ebenezer Ashong,Male,48,Junior High,Greater Accra,Tema,2,No,No,1.0
+F0366,Iddrisu Haruna,Male,62,Primary,Northern,Tamale,20,Yes,No,7.01
+F0367,Adjoa Sarpong,Female,26,Junior High,Central,Cape Coast,7,No,Yes,1.15
+F0368,Ama Danso,Female,25,Junior High,Western,Tarkwa,3,No,No,1.1
+F0369,Comfort Essien,Female,67,Tertiary,Ashanti,Mampong,5,Yes,No,2.03
+F0370,Azara Yakubu,Female,45,No formal education,Upper West,Jirapa,9,No,Yes,4.18
+F0371,Mercy Addo,Female,47,Junior High,Western,Axim,35,Yes,Yes,1.81
+F0372,Abukari Haruna,Male,27,Junior High,Upper East,Bawku,5,Yes,No,5.19
+F0373,Yaa Danso,Female,30,No formal education,Central,Mankessim,13,No,Yes,3.01
+F0374,Ebo Quansah,Male,61,Primary,Western,Tarkwa,16,Yes,No,2.98
+F0375,Selorm Ametepe,Male,34,No formal education,Volta,Kpando,17,No,No,2.51
+F0376,Yaa Appiah,Female,48,Primary,Ashanti,Mampong,37,Yes,No,7.27
+F0377,Yakubu Mahama,Male,34,Primary,Upper West,Lawra,4,No,Yes,2.23
+F0378,Baba Yahaya,Male,31,Junior High,Upper West,Lawra,2,Yes,No,0.76
+F0379,Fiifi Opoku,Male,26,Junior High,Western,Tarkwa,16,No,Yes,4.71
+F0380,Akwasi Acheampong,Male,67,No formal education,Eastern,Nkawkaw,18,Yes,No,1.37
+F0381,Isaac Essien,Male,67,Primary,Ashanti,Mampong,31,No,Yes,1.92
+F0382,Comfort Asante,Female,24,No formal education,Bono,Sunyani,2,Yes,No,5.13
+F0383,Kwadwo Danso,Male,36,Junior High,Bono,Berekum,11,Yes,No,0.89
+F0384,Kwadwo Boateng,Male,47,Primary,Eastern,Akosombo,28,No,Yes,0.85
+F0385,Kwesi Arthur,Male,38,Junior High,Ashanti,Ejura,5,No,Yes,0.69
+F0386,Kaikai Odoi,Female,56,Primary,Greater Accra,Accra,5,No,No,0.67
+F0387,Nana Addo,Male,31,No formal education,Ashanti,Obuasi,7,Yes,Yes,2.34
+F0388,Mawusi Dogbe,Female,21,Tertiary,Volta,Ho,8,Yes,Yes,2.47
+F0389,Delali Kpodo,Male,35,No formal education,Volta,Kpando,11,No,Yes,2.12
+F0390,Kaikai Lamptey,Female,49,Primary,Greater Accra,Ada,34,No,No,0.46
+F0391,Fuseini Seidu,Male,27,Primary,Upper West,Wa,9,Yes,No,0.63
+F0392,Ebenezer Lamptey,Male,61,Tertiary,Greater Accra,Tema,20,No,Yes,1.12
+F0393,Adjoa Ofori,Female,18,Junior High,Western,Axim,1,No,No,1.36
+F0394,Lariba Imoro,Female,21,Junior High,Northern,Savelugu,10,No,Yes,3.79
+F0395,Abdulai Yahaya,Male,44,Tertiary,Upper West,Wa,27,Yes,Yes,3.84
+F0396,Akorfa Gbedemah,Female,45,No formal education,Volta,Keta,3,No,Yes,1.96
+F0397,Samuel Sarpong,Male,33,Tertiary,Ashanti,Obuasi,22,Yes,Yes,2.84
+F0398,Prince Okine,Male,31,Primary,Greater Accra,Tema,2,No,Yes,1.24
+F0399,Kwesi Opoku,Male,21,Junior High,Eastern,Koforidua,2,Yes,No,2.47
+F0400,Esi Antwi,Female,53,Junior High,Western,Takoradi,20,No,Yes,1.18
+F0401,Kofi Quansah,Male,38,Junior High,Bono,Dormaa,11,No,No,2.1
+F0402,Salamatu Imoro,Female,24,Tertiary,Upper West,Wa,14,No,Yes,2.84
+F0403,Emmanuel Osei,Male,39,Primary,Western,Takoradi,4,Yes,Yes,2.94
+F0404,Esi Amoah,Female,67,Tertiary,Bono,Sunyani,11,Yes,Yes,1.85
+F0405,Grace Sarpong,Female,31,Junior High,Central,Cape Coast,19,No,No,2.46
+F0406,Fuseina Iddrisu,Female,65,Senior High,Northern,Tamale,26,No,No,2.46
+F0407,Kofi Sarpong,Male,31,Tertiary,Central,Mankessim,10,No,Yes,1.68
+F0408,Linda Adjei,Female,27,No formal education,Greater Accra,Ada,13,Yes,Yes,1.78
+F0409,Isaac Mensah,Male,31,Tertiary,Bono,Sunyani,3,No,Yes,0.71
+F0410,Kwabena Opoku,Male,35,Junior High,Ashanti,Ejura,3,Yes,No,0.83
+F0411,Armah Odoi,Male,24,Senior High,Greater Accra,Accra,4,Yes,Yes,0.44
+F0412,Akwasi Osei,Male,49,Primary,Eastern,Nkawkaw,7,Yes,No,0.44
+F0413,Kwaku Nkrumah,Male,35,Junior High,Eastern,Koforidua,3,No,Yes,1.2
+F0414,Prince Aryee,Male,56,Senior High,Greater Accra,Ada,15,Yes,Yes,1.69
+F0415,Grace Boateng,Female,44,Junior High,Ashanti,Obuasi,11,Yes,No,1.52
+F0416,Issah Haruna,Male,41,Primary,Upper East,Navrongo,31,No,Yes,2.63
+F0417,Kofi Mensah,Male,42,Primary,Bono,Berekum,6,No,Yes,4.5
+F0418,Tettey Annang,Male,26,Senior High,Greater Accra,Tema,7,Yes,No,2.4
+F0419,Kofi Danso,Male,55,No formal education,Eastern,Akosombo,40,Yes,Yes,1.73
+F0420,Baba Mahama,Male,23,Senior High,Northern,Yendi,10,No,Yes,6.49
+F0421,Yaw Danso,Male,56,Tertiary,Bono,Dormaa,33,Yes,Yes,2.47
+F0422,Mahama Zakaria,Male,70,No formal education,Upper East,Navrongo,40,Yes,Yes,1.42
+F0423,Alhassan Mahama,Male,58,Primary,Upper West,Jirapa,9,No,No,1.76
+F0424,Azara Imoro,Female,42,Senior High,Northern,Savelugu,16,Yes,Yes,1.18
+F0425,Adwoa Opoku,Female,34,No formal education,Central,Cape Coast,1,No,No,1.06
+F0426,Adoley Annang,Female,64,Junior High,Greater Accra,Ada,45,Yes,No,0.87
+F0427,Edinam Adzaho,Female,31,Senior High,Volta,Kpando,20,Yes,No,2.92
+F0428,Abla Agbeko,Female,43,Junior High,Volta,Kpando,24,Yes,No,5.05
+F0429,Fiifi Antwi,Male,58,Junior High,Ashanti,Ejura,40,Yes,No,0.79
+F0430,Dramani Yakubu,Male,66,Senior High,Upper West,Lawra,39,Yes,No,3.19
+F0431,Isaac Arthur,Male,66,Junior High,Ashanti,Ejura,41,Yes,Yes,0.96
+F0432,Iddrisu Zakaria,Male,22,Primary,Upper West,Wa,6,No,Yes,3.35
+F0433,Mawusi Klutse,Female,65,Junior High,Volta,Ho,18,No,No,1.66
+F0434,Priscilla Ankrah,Female,24,Tertiary,Greater Accra,Tema,10,Yes,Yes,0.36
+F0435,Akosua Mensah,Female,48,Senior High,Central,Cape Coast,19,No,No,3.14
+F0436,Ashitey Odoi,Male,67,Junior High,Greater Accra,Accra,37,No,Yes,0.75
+F0437,Asibi Bawa,Female,52,Primary,Northern,Yendi,37,No,No,2.09
+F0438,Daniel Boateng,Male,68,No formal education,Bono,Berekum,43,Yes,Yes,1.23
+F0439,Fiifi Amoah,Male,36,Primary,Ashanti,Ejura,15,Yes,No,1.22
+F0440,Daniel Frimpong,Male,34,No formal education,Western,Axim,22,Yes,Yes,2.33
+F0441,Efua Quansah,Female,35,Tertiary,Bono,Dormaa,8,Yes,Yes,2.09
+F0442,Akosua Bonsu,Female,36,Primary,Western,Tarkwa,5,Yes,No,2.19
+F0443,Ayorkor Sowah,Female,54,Senior High,Greater Accra,Ada,26,No,No,1.34
+F0444,Mercy Frimpong,Female,41,Primary,Central,Mankessim,24,No,No,3.98
+F0445,Samata Sumani,Female,57,Primary,Northern,Tamale,31,Yes,No,2.34
+F0446,Baba Salifu,Male,40,Junior High,Upper East,Bolgatanga,19,No,Yes,0.96
+F0447,Kwabena Agyeman,Male,34,Primary,Western,Axim,7,Yes,No,3.41
+F0448,Isaac Agyeman,Male,28,Senior High,Bono,Dormaa,16,No,Yes,1.92
+F0449,Mahama Alhassan,Male,47,Tertiary,Northern,Savelugu,33,No,Yes,5.62
+F0450,Gifty Baffour,Female,65,Senior High,Eastern,Koforidua,37,Yes,Yes,2.27
+F0451,Kwadwo Amoah,Male,63,Primary,Bono,Sunyani,36,No,Yes,2.16
+F0452,Isaac Sarpong,Male,31,Senior High,Bono,Sunyani,19,No,No,2.88
+F0453,Kwame Baffour,Male,43,Primary,Central,Cape Coast,9,No,No,5.8
+F0454,Kofi Bonsu,Male,55,Tertiary,Ashanti,Kumasi,44,No,Yes,6.26
+F0455,Adiza Tahiru,Female,50,Junior High,Northern,Yendi,28,No,No,3.0
+F0456,Asibi Yahaya,Female,21,Primary,Northern,Tamale,7,Yes,Yes,3.17
+F0457,Dede Lamptey,Female,49,Primary,Greater Accra,Ada,26,Yes,Yes,2.06
+F0458,Dramani Iddrisu,Male,20,No formal education,Upper East,Bawku,3,No,No,1.41
+F0459,Dzifa Kpodo,Male,24,Primary,Volta,Ho,5,Yes,Yes,2.2
+F0460,Akuyea Sowah,Female,52,Tertiary,Greater Accra,Tema,35,No,Yes,1.06
+F0461,Sulemana Abdul-Rahman,Male,23,Senior High,Upper West,Lawra,11,Yes,No,3.04
+F0462,Ayitey Aryee,Male,35,Tertiary,Greater Accra,Accra,5,Yes,Yes,0.66
+F0463,Amina Sumani,Female,49,No formal education,Upper West,Wa,10,Yes,Yes,0.97
+F0464,Adjoa Antwi,Female,52,Junior High,Central,Cape Coast,41,No,No,0.52
+F0465,Joseph Appiah,Male,41,Primary,Ashanti,Mampong,21,Yes,Yes,0.92
+F0466,Kwaku Mensah,Male,22,Junior High,Bono,Sunyani,5,Yes,No,1.78
+F0467,Tetteh Ankrah,Male,60,Primary,Greater Accra,Tema,30,Yes,No,0.91
+F0468,Memunatu Seidu,Female,68,Primary,Northern,Yendi,27,No,Yes,9.21
+F0469,Nortey Narh,Male,65,Junior High,Greater Accra,Ada,41,No,Yes,2.1
+F0470,Adjoa Acheampong,Female,57,Primary,Bono,Sunyani,8,Yes,Yes,1.31
+F0471,Seidu Alhassan,Male,39,Junior High,Upper West,Lawra,8,No,No,3.1
+F0472,Abla Klutse,Female,64,Senior High,Volta,Kpando,44,Yes,Yes,1.41
+F0473,Gifty Agyeman,Female,43,Primary,Central,Mankessim,10,No,No,1.52
+F0474,Emmanuel Essien,Male,25,Tertiary,Central,Cape Coast,12,Yes,Yes,2.01
+F0475,Dramani Tahiru,Male,63,Junior High,Upper East,Navrongo,22,No,No,3.39
+F0476,Iddrisu Seidu,Male,34,Senior High,Upper West,Wa,20,No,Yes,2.06
+F0477,Dzifa Klutse,Male,67,Senior High,Volta,Keta,44,No,Yes,3.41
+F0478,Daniel Amoah,Male,37,Senior High,Ashanti,Ejura,8,Yes,Yes,0.91
+F0479,Atinga Bawa,Male,64,Senior High,Upper East,Bolgatanga,36,No,No,2.35
+F0480,Nortey Quaye,Male,46,Senior High,Greater Accra,Tema,20,No,No,5.13
+F0481,Samuel Owusu,Male,42,Junior High,Eastern,Koforidua,30,No,Yes,2.06
+F0482,Afi Amenyo,Female,33,Primary,Volta,Ho,10,No,Yes,4.25
+F0483,Kofi Ofori,Male,62,No formal education,Eastern,Koforidua,21,No,Yes,1.9
+F0484,Rahinatu Yahaya,Female,21,Junior High,Upper West,Wa,9,Yes,Yes,3.57
+F0485,Kwabena Baffour,Male,42,No formal education,Central,Mankessim,2,No,No,1.74
+F0486,Maame Frimpong,Female,37,Primary,Eastern,Akosombo,24,Yes,No,1.63
+F0487,Ebo Mensah,Male,46,No formal education,Western,Takoradi,13,No,No,1.13
+F0488,Abukari Dawuni,Male,31,Junior High,Northern,Tamale,6,Yes,Yes,3.73
+F0489,Alhassan Abdul-Rahman,Male,53,Primary,Upper West,Wa,1,Yes,Yes,1.51
+F0490,Baba Tahiru,Male,38,Junior High,Upper East,Bawku,5,No,No,3.49
+F0491,Comfort Ofori,Female,27,Senior High,Bono,Sunyani,6,No,Yes,4.49
+F0492,Kodzo Avornyo,Male,28,Senior High,Volta,Keta,18,No,No,2.24
+F0493,Sulemana Iddrisu,Male,54,Primary,Upper West,Wa,10,No,Yes,2.12
+F0494,Fuseini Abdul-Rahman,Male,31,Junior High,Upper East,Bolgatanga,12,Yes,Yes,3.07
+F0495,Ebo Bonsu,Male,34,Junior High,Eastern,Nkawkaw,7,Yes,No,1.5
+F0496,Akwasi Antwi,Male,51,Junior High,Central,Mankessim,40,Yes,Yes,3.16
+F0497,Lartey Odoi,Male,35,Senior High,Greater Accra,Tema,22,No,No,0.36
+F0498,Emmanuel Baffour,Male,38,Primary,Western,Axim,14,No,Yes,1.47
+F0499,Abena Arthur,Female,30,Tertiary,Bono,Berekum,13,No,Yes,0.71
+F0500,Nana Appiah,Male,36,No formal education,Central,Winneba,10,No,Yes,0.73
+F0501,Tetteh Lamptey,Male,54,Senior High,Greater Accra,Tema,39,Yes,Yes,2.45
+F0502,Mahama Imoro,Male,46,Junior High,Upper East,Bolgatanga,4,No,Yes,4.0
+F0503,Akua Sarpong,Female,70,Primary,Bono,Sunyani,34,No,Yes,1.52
+F0504,Kwami Klutse,Male,58,Senior High,Volta,Ho,24,No,No,0.73
+F0505,Daniel Addo,Male,18,No formal education,Eastern,Nkawkaw,8,Yes,No,0.3
+F0506,Akwasi Nkrumah,Male,38,Senior High,Central,Cape Coast,21,Yes,Yes,1.3
+F0507,Atinga Alhassan,Male,33,Junior High,Northern,Savelugu,8,Yes,Yes,12.31
+F0508,Ebo Acheampong,Male,49,No formal education,Eastern,Nkawkaw,34,Yes,Yes,2.34
+F0509,Esi Adu,Female,32,No formal education,Eastern,Akosombo,20,No,No,1.29
+F0510,Fiifi Nkrumah,Male,69,Senior High,Eastern,Akosombo,21,Yes,No,2.38
+F0511,Esi Agyeman,Female,33,Primary,Bono,Berekum,17,No,Yes,0.92
+F0512,Zenabu Yakubu,Female,45,Tertiary,Upper West,Wa,16,No,Yes,2.11
+F0513,Elikem Kpodo,Male,24,Senior High,Volta,Kpando,2,No,Yes,1.91
+F0514,Mawuli Dogbe,Male,66,Senior High,Volta,Ho,12,Yes,Yes,1.71
+F0515,Ebo Adu,Male,66,Primary,Bono,Sunyani,13,Yes,Yes,3.76
+F0516,Kaikai Ashong,Female,60,Senior High,Greater Accra,Ada,13,Yes,No,1.33
+F0517,Akpene Gbedemah,Female,36,Tertiary,Volta,Keta,1,No,Yes,2.69
+F0518,Akwasi Danso,Male,21,No formal education,Ashanti,Kumasi,7,Yes,Yes,1.19
+F0519,Akua Danso,Female,55,Primary,Central,Mankessim,11,No,Yes,3.08
+F0520,Zenabu Abdul-Rahman,Female,40,Primary,Northern,Yendi,8,Yes,No,7.65
+F0521,Akua Mensah,Female,70,Junior High,Western,Axim,7,Yes,Yes,1.01
+F0522,Armah Narh,Male,55,Senior High,Greater Accra,Ada,45,Yes,Yes,0.63
+F0523,Ashitey Teye,Male,46,Junior High,Greater Accra,Accra,22,No,Yes,2.41
+F0524,Kwami Ametepe,Male,70,Junior High,Volta,Ho,15,No,No,1.6
+F0525,Ebo Amoah,Male,60,Primary,Western,Tarkwa,19,No,Yes,4.18
+F0526,Akua Owusu,Female,42,Primary,Western,Takoradi,4,No,No,1.38
+F0527,Adwoa Baffour,Female,18,Primary,Bono,Sunyani,1,No,Yes,5.6
+F0528,Richard Annang,Male,22,Senior High,Greater Accra,Accra,12,No,Yes,1.17
+F0529,Abena Frimpong,Female,41,Junior High,Bono,Sunyani,4,Yes,No,2.73
+F0530,Afua Addo,Female,47,Junior High,Bono,Dormaa,3,No,No,5.98
+F0531,Humu Mahama,Female,19,Senior High,Northern,Tamale,2,No,Yes,2.32
+F0532,Priscilla Quaye,Female,24,No formal education,Greater Accra,Accra,1,Yes,No,0.61
+F0533,Richard Sowah,Male,55,Primary,Greater Accra,Ada,38,No,Yes,0.83
+F0534,Emmanuel Agyeman,Male,57,Primary,Eastern,Koforidua,24,No,Yes,2.36
+F0535,Mariama Iddrisu,Female,19,Tertiary,Northern,Savelugu,9,No,No,1.13
+F0536,Nii Annang,Male,44,Senior High,Greater Accra,Accra,16,Yes,No,1.58
+F0537,Kwesi Mensah,Male,22,Junior High,Central,Cape Coast,11,No,Yes,1.3
+F0538,Lartey Kotey,Male,56,No formal education,Greater Accra,Accra,30,No,No,2.15
+F0539,Mohammed Seidu,Male,62,Primary,Northern,Savelugu,14,Yes,Yes,0.68
+F0540,Kwadwo Baffour,Male,64,Junior High,Ashanti,Obuasi,29,Yes,Yes,1.12
+F0541,Atinga Tahiru,Male,49,Junior High,Upper West,Jirapa,30,Yes,No,0.92
+F0542,Gifty Boateng,Female,51,Tertiary,Ashanti,Kumasi,17,Yes,Yes,1.1
+F0543,Dromo Lamptey,Female,67,Senior High,Greater Accra,Accra,17,No,No,1.25
+F0544,Dromo Aryee,Female,50,Junior High,Greater Accra,Tema,16,No,No,0.97
+F0545,Delali Dogbe,Male,41,Senior High,Volta,Ho,19,Yes,No,1.55
+F0546,Abena Danso,Female,57,Tertiary,Ashanti,Obuasi,31,Yes,Yes,1.64
+F0547,Afua Opoku,Female,49,Junior High,Central,Winneba,30,No,No,2.03
+F0548,Seidu Mahama,Male,62,Senior High,Northern,Savelugu,37,Yes,No,1.57
+F0549,Samata Mahama,Female,45,Tertiary,Northern,Yendi,22,No,No,4.4
+F0550,Salamatu Yahaya,Female,64,Primary,Upper East,Bolgatanga,36,Yes,Yes,3.48
+F0551,Esinam Ametepe,Female,20,Tertiary,Volta,Ho,7,Yes,Yes,2.27
+F0552,Emmanuel Sarpong,Male,19,No formal education,Western,Axim,5,No,Yes,2.51
+F0553,Mawusi Agbeko,Female,23,Senior High,Volta,Keta,7,Yes,Yes,2.15
+F0554,Adjoa Danso,Female,47,Senior High,Western,Tarkwa,32,No,Yes,6.1
+F0555,Comfort Agyeman,Female,55,Junior High,Bono,Berekum,28,Yes,No,2.22
+F0556,Abdulai Sumani,Male,29,Junior High,Northern,Tamale,4,No,No,2.4
+F0557,Ayamga Alhassan,Male,26,Junior High,Upper West,Lawra,16,No,Yes,1.6
+F0558,Kodzo Adzaho,Male,63,Primary,Volta,Kpando,35,No,Yes,0.97
+F0559,Dramani Seidu,Male,57,Primary,Upper West,Lawra,5,Yes,No,1.19
+F0560,Kwami Dzokoto,Male,52,Primary,Volta,Kpando,19,No,Yes,1.06
+F0561,Fuseini Iddrisu,Male,43,Junior High,Northern,Tamale,30,No,No,2.76
+F0562,Kwame Owusu,Male,40,Junior High,Ashanti,Ejura,4,Yes,Yes,2.2
+F0563,Emmanuel Nkrumah,Male,19,Primary,Central,Cape Coast,9,Yes,Yes,1.86
+F0564,Ebenezer Amartey,Male,27,Tertiary,Greater Accra,Ada,6,No,Yes,0.68
+F0565,Elikem Tsikata,Male,65,Junior High,Volta,Keta,13,Yes,No,3.09
+F0566,Ebo Appiah,Male,35,Junior High,Eastern,Nkawkaw,24,No,Yes,2.81
+F0567,Afua Boateng,Female,55,Junior High,Eastern,Akosombo,19,No,No,1.64
+F0568,Araba Osei,Female,55,Primary,Eastern,Nkawkaw,11,Yes,Yes,1.22
+F0569,Ayamga Abdul-Rahman,Male,34,Senior High,Upper East,Navrongo,17,No,Yes,3.25
+F0570,Alhassan Dawuni,Male,28,Junior High,Northern,Savelugu,3,No,No,3.22
+F0571,Afua Danso,Female,54,No formal education,Bono,Sunyani,31,Yes,Yes,0.98
+F0572,Akwasi Baffour,Male,22,Tertiary,Central,Mankessim,3,No,Yes,1.73
+F0573,Samuel Baffour,Male,44,Senior High,Eastern,Akosombo,9,Yes,Yes,2.11
+F0574,Kwadwo Adu,Male,65,Senior High,Ashanti,Mampong,44,Yes,No,1.05
+F0575,Adwoa Owusu,Female,55,Senior High,Ashanti,Kumasi,24,No,Yes,2.02
+F0576,Comfort Arthur,Female,58,Tertiary,Western,Takoradi,6,Yes,Yes,0.75
+F0577,Kwadwo Opoku,Male,22,Primary,Bono,Berekum,4,No,No,5.22
+F0578,Yakubu Alhassan,Male,28,Junior High,Northern,Savelugu,16,Yes,No,6.09
+F0579,Elorm Avornyo,Male,32,Junior High,Volta,Ho,16,No,No,1.55
+F0580,Ashitey Quaye,Male,33,Primary,Greater Accra,Tema,18,Yes,No,1.34
+F0581,Kofi Gyamfi,Male,28,Primary,Ashanti,Ejura,1,No,No,0.42
+F0582,Akorfa Tsikata,Female,69,No formal education,Volta,Ho,10,No,Yes,0.9
+F0583,Dede Kotey,Female,26,Senior High,Greater Accra,Tema,3,No,Yes,0.91
+F0584,Mercy Acheampong,Female,55,Senior High,Ashanti,Ejura,15,No,No,0.95
+F0585,Isaac Addo,Male,49,Senior High,Central,Mankessim,1,No,No,2.76
+F0586,Akwasi Addo,Male,50,Primary,Bono,Sunyani,2,No,No,7.76
+F0587,Lariba Salifu,Female,29,Primary,Upper East,Navrongo,9,No,No,1.16
+F0588,Isaac Opoku,Male,34,Junior High,Ashanti,Kumasi,7,No,Yes,1.09
+F0589,Akpene Amenyo,Female,50,Junior High,Volta,Kpando,5,No,Yes,2.07
+F0590,Dzidzor Tsikata,Female,33,Tertiary,Volta,Ho,7,No,No,4.73
+F0591,Mawusi Tsikata,Female,54,Senior High,Volta,Kpando,6,Yes,Yes,0.86
+F0592,Abena Addo,Female,20,Tertiary,Bono,Berekum,4,No,No,2.72
+F0593,Kofi Owusu,Male,21,Senior High,Eastern,Nkawkaw,1,No,No,5.37
+F0594,Yaa Boateng,Female,56,Tertiary,Bono,Sunyani,30,Yes,Yes,0.87
+F0595,Nana Nkrumah,Male,50,Junior High,Western,Axim,23,Yes,No,0.83
+F0596,Delali Amenyo,Male,20,No formal education,Volta,Ho,2,No,No,1.4
+F0597,Azara Dawuni,Female,65,No formal education,Northern,Yendi,30,No,No,2.11
+F0598,Adiza Bawa,Female,18,Junior High,Upper West,Lawra,5,Yes,Yes,4.1
+F0599,Atinga Iddrisu,Male,68,Primary,Upper East,Navrongo,1,Yes,No,2.71
+F0600,Fuseina Salifu,Female,56,Primary,Upper East,Navrongo,13,Yes,Yes,0.81
+F0601,Alhassan Imoro,Male,70,Tertiary,Upper East,Bolgatanga,6,No,Yes,3.19
+F0602,Amina Yahaya,Female,68,Primary,Upper West,Lawra,1,No,Yes,1.78
+F0603,Fuseini Bawa,Male,34,Tertiary,Upper West,Lawra,13,No,No,5.41
+F0604,Prince Narh,Male,58,Senior High,Greater Accra,Accra,10,No,No,0.74
+F0605,Sedinam Amenyo,Female,29,Senior High,Volta,Ho,4,No,Yes,1.23
+F0606,Talata Seidu,Female,42,Senior High,Northern,Savelugu,15,Yes,No,3.98
+F0607,Fiifi Appiah,Male,30,Primary,Western,Takoradi,14,No,Yes,2.84
+F0608,Mariama Dawuni,Female,43,Senior High,Northern,Yendi,9,Yes,No,3.77
+F0609,Yaw Ofori,Male,64,Primary,Bono,Sunyani,13,Yes,Yes,0.85
+F0610,Delali Ametepe,Male,41,Tertiary,Volta,Ho,1,No,No,2.49
+F0611,Afi Kpodo,Female,22,Primary,Volta,Kpando,3,No,Yes,0.97
+F0612,Fiifi Baffour,Male,35,Primary,Central,Cape Coast,8,Yes,No,2.07
+F0613,Issah Yakubu,Male,59,Senior High,Upper West,Lawra,21,No,Yes,1.07
+F0614,Akosua Agyeman,Female,45,Senior High,Western,Axim,30,No,No,2.35
+F0615,Dramani Mahama,Male,47,Junior High,Upper East,Bolgatanga,36,Yes,No,1.44
+F0616,Samata Seidu,Female,40,Junior High,Upper East,Bolgatanga,29,Yes,Yes,1.08
+F0617,Comfort Appiah,Female,33,Primary,Eastern,Akosombo,15,Yes,Yes,2.76
+F0618,Kwaku Ofori,Male,49,Senior High,Eastern,Nkawkaw,16,No,No,2.08
+F0619,Samuel Nkrumah,Male,51,Primary,Ashanti,Kumasi,12,No,No,1.25
+F0620,Ayorkor Ankrah,Female,65,Primary,Greater Accra,Ada,36,No,Yes,2.58
+F0621,Comfort Frimpong,Female,50,Primary,Central,Cape Coast,4,Yes,Yes,1.38
+F0622,Yaw Frimpong,Male,70,Primary,Central,Cape Coast,26,No,Yes,1.84
+F0623,Ashitey Amartey,Male,61,Primary,Greater Accra,Ada,38,No,No,1.27
+F0624,Akosua Acheampong,Female,22,Junior High,Central,Cape Coast,7,No,No,1.24
+F0625,Talata Zakaria,Female,38,Primary,Upper East,Bawku,2,Yes,Yes,3.1
+F0626,Fiifi Acheampong,Male,38,Primary,Eastern,Akosombo,26,No,No,1.31
+F0627,Maame Nkrumah,Female,18,Junior High,Western,Tarkwa,3,No,No,1.41
+F0628,Akosua Amoah,Female,27,Primary,Western,Tarkwa,3,Yes,No,4.08
+F0629,Ayishetu Mahama,Female,58,Senior High,Northern,Yendi,33,Yes,Yes,1.54
+F0630,Mercy Sarpong,Female,36,Tertiary,Western,Takoradi,20,Yes,Yes,0.42
+F0631,Dramani Abdul-Rahman,Male,25,Junior High,Upper West,Jirapa,14,Yes,Yes,6.62
+F0632,Emmanuel Acheampong,Male,33,Tertiary,Western,Axim,18,No,Yes,8.31
+F0633,Yaw Agyeman,Male,32,No formal education,Central,Cape Coast,10,Yes,Yes,1.41
+F0634,Isaac Appiah,Male,27,No formal education,Western,Axim,12,Yes,Yes,0.56
+F0635,Tettey Quaye,Male,23,Senior High,Greater Accra,Tema,4,No,Yes,0.9
+F0636,Asibi Haruna,Female,58,Senior High,Upper East,Bawku,13,Yes,No,1.97
+F0637,Yaa Addo,Female,61,Senior High,Eastern,Koforidua,7,Yes,Yes,1.61
+F0638,Kwaku Boateng,Male,44,No formal education,Eastern,Nkawkaw,31,No,No,0.92
+F0639,Samata Iddrisu,Female,50,Senior High,Upper West,Wa,37,Yes,Yes,3.57
+F0640,Fiifi Mensah,Male,66,Junior High,Bono,Sunyani,38,Yes,No,3.21
+F0641,Abdulai Bawa,Male,62,Primary,Upper East,Navrongo,29,Yes,Yes,0.95
+F0642,Grace Baffour,Female,19,Primary,Bono,Sunyani,9,Yes,No,3.56
+F0643,Delali Klutse,Male,68,Tertiary,Volta,Keta,19,No,No,6.17
+F0644,Gifty Amoah,Female,21,No formal education,Central,Mankessim,10,Yes,Yes,2.0
+F0645,Ayishetu Dawuni,Female,19,Senior High,Upper West,Wa,5,Yes,No,2.06
+F0646,Kofi Essien,Male,39,Junior High,Western,Takoradi,25,No,Yes,1.65
+F0647,Ama Opoku,Female,57,Senior High,Central,Mankessim,26,No,No,2.6
+F0648,Fuseini Yakubu,Male,22,Senior High,Northern,Yendi,2,Yes,Yes,1.02
+F0649,Kwesi Osei,Male,33,Senior High,Bono,Dormaa,5,Yes,Yes,2.58
+F0650,Sena Amegashie,Male,31,Primary,Volta,Kpando,3,No,Yes,1.42
+F0651,Mercy Baffour,Female,39,No formal education,Central,Cape Coast,17,No,No,5.45
+F0652,Ayishetu Zakaria,Female,70,Junior High,Upper East,Bolgatanga,25,No,Yes,2.11
+F0653,Araba Boateng,Female,35,Junior High,Eastern,Koforidua,13,Yes,No,4.9
+F0654,Enyonam Fiagbe,Female,29,Primary,Volta,Keta,13,Yes,Yes,0.93
+F0655,Abdulai Dawuni,Male,24,Primary,Northern,Tamale,6,Yes,Yes,4.1
+F0656,Amina Haruna,Female,28,Primary,Northern,Tamale,15,No,Yes,3.49
+F0657,Zenabu Yahaya,Female,25,No formal education,Upper West,Lawra,6,No,No,1.5
+F0658,Seidu Salifu,Male,48,No formal education,Upper East,Navrongo,9,Yes,No,2.6
+F0659,Grace Appiah,Female,40,Tertiary,Ashanti,Mampong,29,No,Yes,3.73
+F0660,Akosua Ofori,Female,44,Primary,Eastern,Koforidua,29,Yes,No,1.48
+F0661,Priscilla Okine,Female,62,Tertiary,Greater Accra,Tema,28,No,Yes,0.39
+F0662,Mohammed Haruna,Male,48,Tertiary,Upper West,Jirapa,22,No,Yes,2.49
+F0663,Kwesi Boateng,Male,26,Primary,Ashanti,Kumasi,15,No,Yes,1.05
+F0664,Ama Appiah,Female,37,Senior High,Eastern,Nkawkaw,11,Yes,Yes,1.47
+F0665,Mahama Dawuni,Male,34,Junior High,Northern,Yendi,22,No,Yes,2.74
+F0666,Iddrisu Salifu,Male,61,Senior High,Upper East,Bawku,19,Yes,No,0.84
+F0667,Baba Yakubu,Male,34,No formal education,Northern,Savelugu,24,No,Yes,1.09
+F0668,Dzidzor Klutse,Female,25,Primary,Volta,Kpando,12,Yes,No,2.4
+F0669,Efua Opoku,Female,57,No formal education,Bono,Berekum,13,No,No,1.71
+F0670,Michael Narh,Male,40,Junior High,Greater Accra,Ada,14,Yes,No,0.23
+F0671,Gifty Quansah,Female,23,Tertiary,Bono,Dormaa,4,Yes,No,3.75
+F0672,Ayamga Zakaria,Male,54,Senior High,Upper East,Bawku,20,Yes,No,2.76
+F0673,Seidu Yahaya,Male,29,Senior High,Upper East,Bolgatanga,17,Yes,Yes,1.52
+F0674,Efua Adu,Female,64,Tertiary,Ashanti,Mampong,31,Yes,Yes,0.82
+F0675,Seidu Imoro,Male,62,Senior High,Upper East,Navrongo,45,No,Yes,3.86
+F0676,Abukari Alhassan,Male,37,No formal education,Upper West,Lawra,2,Yes,No,3.11
+F0677,Abdulai Iddrisu,Male,47,Senior High,Northern,Tamale,35,Yes,Yes,12.03
+F0678,Kofi Boateng,Male,48,Junior High,Ashanti,Ejura,36,Yes,No,2.32
+F0679,Dramani Bawa,Male,52,No formal education,Northern,Savelugu,20,Yes,No,3.63
+F0680,Kwabena Bonsu,Male,21,Junior High,Bono,Berekum,10,No,Yes,2.12
+F0681,Iddrisu Yakubu,Male,35,Tertiary,Upper West,Lawra,17,No,No,4.11
+F0682,Ashitey Lamptey,Male,27,Primary,Greater Accra,Accra,5,Yes,Yes,1.57
+F0683,Kwabena Danso,Male,54,Junior High,Bono,Sunyani,39,No,Yes,4.96
+F0684,Araba Quansah,Female,21,Primary,Bono,Dormaa,10,No,No,1.71
+F0685,Dede Amartey,Female,45,No formal education,Greater Accra,Tema,24,No,Yes,0.83
+F0686,Akpene Dzokoto,Female,56,No formal education,Volta,Keta,30,Yes,Yes,1.35
+F0687,Nana Antwi,Male,68,Senior High,Central,Mankessim,4,Yes,Yes,2.89
+F0688,Abdulai Seidu,Male,33,Senior High,Northern,Yendi,2,No,Yes,7.08
+F0689,Isaac Acheampong,Male,18,Primary,Central,Winneba,2,No,No,1.37
+F0690,Humu Yahaya,Female,56,Primary,Upper West,Wa,44,No,No,1.95
+F0691,Kwame Sarpong,Male,18,Primary,Bono,Dormaa,1,No,Yes,2.83
+F0692,Alhassan Seidu,Male,21,No formal education,Upper West,Lawra,8,Yes,Yes,2.17
+F0693,Akosua Essien,Female,70,Junior High,Bono,Berekum,17,No,Yes,4.14
+F0694,Kwabena Adu,Male,63,Senior High,Bono,Berekum,33,No,No,0.61
+F0695,Daniel Mensah,Male,55,Senior High,Ashanti,Kumasi,29,Yes,No,1.1
+F0696,Emmanuel Quansah,Male,62,Junior High,Eastern,Akosombo,32,No,Yes,1.13
+F0697,Memunatu Tahiru,Female,21,Junior High,Upper West,Jirapa,6,Yes,Yes,0.63
+F0698,Sulemana Imoro,Male,22,No formal education,Northern,Tamale,11,No,No,1.62
+F0699,Emmanuel Arthur,Male,33,Primary,Ashanti,Ejura,4,No,No,1.04
+F0700,Fiifi Adu,Male,19,Tertiary,Ashanti,Mampong,5,No,Yes,1.6
+F0701,Sulemana Haruna,Male,65,Senior High,Northern,Tamale,24,No,No,5.62
+F0702,Baba Zakaria,Male,20,Tertiary,Upper East,Bolgatanga,1,No,Yes,2.02
+F0703,Dede Aryee,Female,46,Tertiary,Greater Accra,Ada,23,Yes,Yes,0.58
+F0704,Lartey Ashong,Male,63,Senior High,Greater Accra,Accra,13,Yes,No,1.04
+F0705,Tetteh Kotey,Male,56,Tertiary,Greater Accra,Ada,43,Yes,Yes,2.03
+F0706,Dramani Sumani,Male,30,Junior High,Northern,Savelugu,17,Yes,Yes,1.6
+F0707,Abena Sarpong,Female,42,No formal education,Ashanti,Mampong,2,Yes,No,1.04
+F0708,Rahinatu Mahama,Female,47,No formal education,Northern,Savelugu,18,Yes,No,4.03
+F0709,Fiifi Sarpong,Male,58,No formal education,Central,Cape Coast,20,Yes,Yes,1.58
+F0710,Efua Addo,Female,40,No formal education,Central,Cape Coast,28,Yes,No,2.65
+F0711,Abukari Seidu,Male,33,Junior High,Upper East,Bawku,12,No,No,2.32
+F0712,Azara Iddrisu,Female,60,Senior High,Northern,Yendi,10,Yes,No,4.39
+F0713,Ayamga Salifu,Male,64,Senior High,Upper West,Lawra,18,No,No,1.35
+F0714,Sulemana Bawa,Male,43,Junior High,Upper West,Lawra,5,No,No,2.5
+F0715,Maame Appiah,Female,19,Primary,Bono,Berekum,7,No,Yes,2.06
+F0716,Sulemana Tahiru,Male,44,Senior High,Upper West,Lawra,20,Yes,Yes,1.21
+F0717,Rahinatu Iddrisu,Female,65,Junior High,Northern,Yendi,31,Yes,No,1.13
+F0718,Akwasi Arthur,Male,70,No formal education,Central,Mankessim,32,No,No,2.72
+F0719,Kwesi Ofori,Male,39,Primary,Eastern,Nkawkaw,20,No,Yes,1.46
+F0720,Baba Alhassan,Male,25,Primary,Northern,Yendi,4,Yes,Yes,1.56
+F0721,Dede Annang,Female,48,Primary,Greater Accra,Accra,1,No,No,1.02
+F0722,Comfort Osei,Female,62,Senior High,Bono,Dormaa,22,No,Yes,4.6
+F0723,Elikem Dzokoto,Male,68,Senior High,Volta,Keta,37,Yes,Yes,0.46
+F0724,Ayitey Sowah,Male,20,Senior High,Greater Accra,Ada,2,No,No,0.44
+F0725,Mahama Sumani,Male,33,Primary,Upper West,Jirapa,16,Yes,No,1.45
+F0726,Kaikai Narh,Female,43,Senior High,Greater Accra,Ada,31,Yes,No,2.6
+F0727,Fuseina Abdul-Rahman,Female,23,Senior High,Upper West,Lawra,1,No,No,2.99
+F0728,Kwame Osei,Male,64,Primary,Ashanti,Obuasi,16,Yes,Yes,2.85
+F0729,Comfort Mensah,Female,23,Senior High,Central,Mankessim,10,No,No,0.91
+F0730,Amina Yakubu,Female,53,Junior High,Upper East,Bolgatanga,43,Yes,Yes,1.2
+F0731,Dramani Salifu,Male,66,Junior High,Upper West,Lawra,25,Yes,Yes,3.3
+F0732,Mercy Bonsu,Female,54,No formal education,Central,Winneba,15,No,No,1.86
+F0733,Akwasi Gyamfi,Male,58,Junior High,Bono,Dormaa,13,Yes,No,3.25
+F0734,Ayishetu Bawa,Female,31,No formal education,Upper West,Lawra,3,Yes,No,2.25
+F0735,Kwaku Addo,Male,61,Primary,Eastern,Akosombo,1,No,Yes,2.13
+F0736,Mahama Bawa,Male,40,Primary,Upper East,Navrongo,12,No,No,2.57
+F0737,Baba Bawa,Male,21,Tertiary,Upper West,Jirapa,8,No,No,4.02
+F0738,Afua Ofori,Female,37,Primary,Western,Takoradi,24,Yes,No,2.92
+F0739,Abdulai Imoro,Male,36,Junior High,Upper West,Wa,10,Yes,No,0.95
+F0740,Delali Fiagbe,Male,45,Primary,Volta,Ho,22,No,Yes,0.47
+F0741,Yayra Ametepe,Female,32,Tertiary,Volta,Keta,7,Yes,No,3.28
+F0742,Talata Iddrisu,Female,42,Junior High,Upper West,Lawra,17,Yes,No,5.14
+F0743,Mariama Haruna,Female,40,Tertiary,Upper East,Bawku,11,No,No,1.27
+F0744,Kwame Opoku,Male,35,Primary,Eastern,Koforidua,10,Yes,No,0.59
+F0745,Ayamga Tahiru,Male,54,No formal education,Upper West,Wa,8,Yes,No,2.67
+F0746,Kwaku Owusu,Male,34,Junior High,Western,Axim,6,Yes,Yes,3.15
+F0747,Atinga Salifu,Male,58,Junior High,Northern,Savelugu,37,No,Yes,8.47
+F0748,Nana Sarpong,Male,31,Senior High,Western,Tarkwa,6,No,No,2.45
+F0749,Joseph Agyeman,Male,63,Senior High,Western,Axim,27,No,No,1.44
+F0750,Nortey Okine,Male,37,Junior High,Greater Accra,Ada,5,Yes,No,0.63
+F0751,Daniel Sarpong,Male,20,Tertiary,Bono,Dormaa,2,Yes,Yes,2.36
+F0752,Priscilla Sowah,Female,25,Junior High,Greater Accra,Ada,2,No,Yes,0.9
+F0753,Emmanuel Adu,Male,60,Primary,Ashanti,Obuasi,10,Yes,No,0.98
+F0754,Samuel Arthur,Male,64,Junior High,Bono,Berekum,1,No,No,8.0
+F0755,Rahinatu Haruna,Female,29,No formal education,Northern,Yendi,8,No,Yes,8.41
+F0756,Kwesi Appiah,Male,49,Senior High,Central,Cape Coast,29,No,No,3.56
+F0757,Lariba Haruna,Female,48,No formal education,Upper West,Jirapa,7,Yes,Yes,1.45
+F0758,Emmanuel Gyamfi,Male,25,Primary,Western,Tarkwa,1,No,Yes,3.01
+F0759,Michael Teye,Male,41,Junior High,Greater Accra,Tema,18,Yes,Yes,1.59
+F0760,Atinga Zakaria,Male,54,No formal education,Upper West,Jirapa,19,No,Yes,3.29
+F0761,Priscilla Amartey,Female,69,No formal education,Greater Accra,Tema,17,No,Yes,2.29
+F0762,Zenabu Seidu,Female,62,Senior High,Northern,Yendi,33,No,No,4.22
+F0763,Efua Ofori,Female,23,No formal education,Bono,Sunyani,6,No,No,3.65
+F0764,Comfort Gyamfi,Female,30,Junior High,Bono,Berekum,2,No,No,3.43
+F0765,Afua Quansah,Female,41,Primary,Western,Tarkwa,22,No,Yes,2.21
+F0766,Salamatu Seidu,Female,25,Primary,Upper West,Lawra,15,Yes,Yes,0.86
+F0767,Mahama Seidu,Male,48,Primary,Upper East,Bawku,9,No,Yes,2.46
+F0768,Abena Gyamfi,Female,18,Senior High,Central,Mankessim,6,No,No,1.29
+F0769,Ayorkor Amartey,Female,24,Tertiary,Greater Accra,Accra,13,Yes,Yes,0.5
+F0770,Ebo Opoku,Male,20,Primary,Western,Takoradi,6,No,No,4.94
+F0771,Abdulai Alhassan,Male,33,Tertiary,Upper East,Bawku,11,No,No,6.6
+F0772,Kwame Gyamfi,Male,58,Junior High,Bono,Berekum,2,Yes,No,5.29
+F0773,Kwame Agyeman,Male,27,Senior High,Ashanti,Ejura,3,Yes,Yes,2.1
+F0774,Abukari Iddrisu,Male,70,Senior High,Upper West,Jirapa,45,No,Yes,5.67
+F0775,Seyram Kpodo,Male,32,Senior High,Volta,Kpando,4,Yes,Yes,1.81
+F0776,Kwadwo Addo,Male,20,Senior High,Bono,Sunyani,8,Yes,Yes,2.64
+F0777,Isaac Bonsu,Male,35,Junior High,Central,Cape Coast,3,No,No,0.93
+F0778,Ashitey Okine,Male,57,Junior High,Greater Accra,Accra,42,Yes,Yes,1.37
+F0779,Grace Gyamfi,Female,23,Primary,Eastern,Koforidua,7,Yes,No,1.87
+F0780,Edem Amegashie,Male,21,No formal education,Volta,Kpando,1,No,Yes,0.82
+F0781,Akpene Ahiable,Female,63,Senior High,Volta,Ho,24,Yes,No,1.75
+F0782,Seidu Yakubu,Male,49,No formal education,Upper East,Bawku,7,No,No,2.23
+F0783,Korkor Odoi,Female,36,Primary,Greater Accra,Accra,16,No,Yes,3.18
+F0784,Naa Odoi,Female,58,No formal education,Greater Accra,Ada,30,No,No,1.85
+F0785,Grace Osei,Female,62,Primary,Central,Winneba,22,No,Yes,1.81
+F0786,Abukari Salifu,Male,37,Junior High,Northern,Tamale,24,No,No,3.34
+F0787,Maame Addo,Female,47,Junior High,Ashanti,Kumasi,33,Yes,No,1.85
+F0788,Baba Imoro,Male,18,Junior High,Upper East,Bolgatanga,1,No,No,2.07
+F0789,Mahama Salifu,Male,34,No formal education,Northern,Yendi,20,Yes,No,1.5
+F0790,Grace Frimpong,Female,49,Junior High,Ashanti,Mampong,25,No,Yes,1.64
+F0791,Nana Asante,Male,28,Junior High,Ashanti,Obuasi,13,No,No,1.15
+F0792,Yaa Owusu,Female,70,Senior High,Central,Winneba,28,Yes,No,0.85
+F0793,Ayishetu Seidu,Female,69,Junior High,Upper West,Jirapa,34,Yes,Yes,3.42
+F0794,Edem Avornyo,Male,31,Junior High,Volta,Ho,14,No,Yes,2.28
+F0795,Kofi Acheampong,Male,39,Junior High,Central,Mankessim,2,Yes,No,0.62
+F0796,Araba Frimpong,Female,28,Tertiary,Eastern,Koforidua,1,Yes,No,1.67
+F0797,Nana Arthur,Male,44,Senior High,Bono,Dormaa,5,Yes,Yes,4.25
+F0798,Esi Arthur,Female,24,Junior High,Central,Cape Coast,7,No,No,3.4
+F0799,Isaac Asante,Male,38,Junior High,Western,Tarkwa,25,No,No,3.33
+F0800,Nana Agyeman,Male,47,No formal education,Central,Mankessim,9,No,Yes,1.84
+F0801,Nana Bonsu,Male,50,Tertiary,Ashanti,Kumasi,20,No,Yes,1.08
+F0802,Ebo Osei,Male,49,Primary,Western,Tarkwa,7,Yes,No,0.94
+F0803,Fuseina Sumani,Female,29,Primary,Northern,Yendi,3,Yes,No,3.54
+F0804,Samuel Essien,Male,59,Tertiary,Bono,Sunyani,37,No,No,2.94
+F0805,Abdulai Haruna,Male,54,Senior High,Upper West,Wa,35,No,Yes,5.46
+F0806,Issah Imoro,Male,57,No formal education,Upper West,Wa,32,No,No,4.88
+F0807,Adiza Imoro,Female,42,No formal education,Northern,Tamale,11,Yes,No,2.66
+F0808,Tettey Aryee,Male,65,No formal education,Greater Accra,Tema,24,No,No,0.51
+F0809,Akosua Gyamfi,Female,38,Junior High,Western,Takoradi,5,No,Yes,1.49
+F0810,Afua Asante,Female,60,No formal education,Bono,Dormaa,17,No,No,2.67
+F0811,Afua Owusu,Female,28,Tertiary,Ashanti,Kumasi,3,No,Yes,1.59
+F0812,Kodzo Dzokoto,Male,31,Tertiary,Volta,Keta,21,No,Yes,1.27
+F0813,Fuseini Haruna,Male,45,Junior High,Upper East,Navrongo,5,No,No,2.72
+F0814,Araba Essien,Female,47,Junior High,Eastern,Nkawkaw,37,No,No,1.33
+F0815,Ayamga Mahama,Male,57,Primary,Upper West,Lawra,21,Yes,Yes,1.73
+F0816,Elikem Gbedemah,Male,33,No formal education,Volta,Ho,4,Yes,No,2.17
+F0817,Kofi Antwi,Male,64,Senior High,Ashanti,Kumasi,24,Yes,Yes,1.41
+F0818,Nii Kotey,Male,35,No formal education,Greater Accra,Accra,25,No,Yes,1.25
+F0819,Atinga Haruna,Male,46,No formal education,Upper East,Bolgatanga,32,No,Yes,2.76
+F0820,Daniel Adu,Male,67,Primary,Bono,Sunyani,37,No,Yes,1.18
+F0821,Kwabena Mensah,Male,46,No formal education,Ashanti,Ejura,8,No,No,1.35
+F0822,Abukari Imoro,Male,54,Junior High,Upper East,Navrongo,24,Yes,No,5.54
+F0823,Ashitey Narh,Male,66,Senior High,Greater Accra,Accra,2,No,No,0.54
+F0824,Alhassan Salifu,Male,69,Senior High,Upper East,Navrongo,22,No,Yes,0.66
+F0825,Fuseini Tahiru,Male,44,Junior High,Upper East,Navrongo,17,Yes,Yes,0.77
+F0826,Ama Ofori,Female,40,Senior High,Ashanti,Mampong,29,Yes,Yes,1.83
+F0827,Fuseini Dawuni,Male,28,Junior High,Upper East,Bolgatanga,13,Yes,No,2.38
+F0828,Selorm Tsikata,Male,46,Senior High,Volta,Kpando,18,Yes,Yes,1.68
+F0829,Kokou Klutse,Male,66,Junior High,Volta,Keta,25,No,Yes,3.73
+F0830,Yaw Nkrumah,Male,43,Primary,Ashanti,Mampong,18,No,No,0.36
+F0831,Kwabena Acheampong,Male,36,Tertiary,Eastern,Nkawkaw,9,No,No,2.28
+F0832,Kwadwo Quansah,Male,23,Primary,Eastern,Akosombo,7,Yes,Yes,4.59
+F0833,Kwaku Frimpong,Male,38,No formal education,Central,Mankessim,19,No,Yes,0.91
+F0834,Priscilla Adjei,Female,30,Primary,Greater Accra,Accra,11,No,No,0.86
+F0835,Mawusi Agbodza,Female,69,Junior High,Volta,Keta,42,Yes,Yes,1.15
+F0836,Adiza Haruna,Female,45,Junior High,Upper West,Wa,25,No,Yes,1.47
+F0837,Edinam Agbodza,Female,25,Junior High,Volta,Kpando,7,Yes,No,1.48
+F0838,Ayitey Adjei,Male,21,Tertiary,Greater Accra,Accra,10,Yes,Yes,2.54
+F0839,Nana Acheampong,Male,63,Primary,Ashanti,Kumasi,35,Yes,Yes,5.42
+F0840,Nana Baffour,Male,67,Junior High,Bono,Berekum,20,Yes,Yes,1.91
+F0841,Ama Osei,Female,58,Junior High,Eastern,Nkawkaw,23,No,Yes,5.65
+F0842,Seidu Dawuni,Male,24,Senior High,Upper East,Bolgatanga,10,Yes,Yes,2.39
+F0843,Comfort Baffour,Female,23,Primary,Bono,Dormaa,8,Yes,Yes,6.7
+F0844,Kwame Antwi,Male,28,No formal education,Ashanti,Mampong,15,Yes,No,1.7
+F0845,Esi Ofori,Female,57,Junior High,Ashanti,Obuasi,8,Yes,Yes,1.95
+F0846,Daniel Appiah,Male,58,Senior High,Ashanti,Obuasi,16,Yes,No,2.24
+F0847,Patience Narh,Female,62,Senior High,Greater Accra,Tema,13,Yes,No,7.27
+F0848,Yaw Adu,Male,23,Junior High,Ashanti,Obuasi,8,No,Yes,3.0
+F0849,Akorfa Dzokoto,Female,26,Senior High,Volta,Keta,3,Yes,Yes,1.18
+F0850,Yakubu Zakaria,Male,65,Junior High,Upper East,Bolgatanga,10,No,No,4.19
+F0851,Gifty Opoku,Female,67,No formal education,Bono,Sunyani,15,Yes,No,1.88
+F0852,Mawuli Dzokoto,Male,56,No formal education,Volta,Ho,26,No,No,1.34
+F0853,Joseph Essien,Male,23,No formal education,Bono,Berekum,12,No,Yes,4.04
+F0854,Kwabena Essien,Male,21,Primary,Eastern,Koforidua,9,Yes,Yes,1.83
+F0855,Emmanuel Boateng,Male,20,Junior High,Eastern,Koforidua,2,Yes,Yes,2.13
+F0856,Mawuli Gbedemah,Male,54,Junior High,Volta,Kpando,38,No,No,1.82
+F0857,Maame Quansah,Female,62,Junior High,Eastern,Nkawkaw,5,No,No,2.2
+F0858,Abena Appiah,Female,51,Junior High,Ashanti,Obuasi,7,No,Yes,2.32
+F0859,Lariba Yahaya,Female,31,Senior High,Upper East,Bawku,5,Yes,No,0.73
+F0860,Esinam Adzaho,Female,58,Senior High,Volta,Kpando,41,Yes,Yes,2.69
+F0861,Emmanuel Opoku,Male,21,Primary,Bono,Dormaa,9,No,No,1.3
+F0862,Yaw Antwi,Male,61,Junior High,Bono,Sunyani,24,No,Yes,0.98
+F0863,Richard Quaye,Male,65,Junior High,Greater Accra,Ada,36,Yes,No,1.04
+F0864,Atinga Imoro,Male,56,Junior High,Upper West,Jirapa,27,No,No,2.65
+F0865,Seyram Adzaho,Male,64,Primary,Volta,Kpando,11,No,No,1.19
+F0866,Ayamga Yahaya,Male,49,Primary,Upper East,Bawku,23,Yes,Yes,3.85
+F0867,Kwami Agbodza,Male,42,Senior High,Volta,Ho,32,Yes,No,0.8
+F0868,Akorfa Ametepe,Female,35,Senior High,Volta,Kpando,2,Yes,No,1.41
+F0869,Samuel Asante,Male,66,Primary,Central,Cape Coast,28,No,Yes,1.27
+F0870,Kwabena Ofori,Male,54,Junior High,Ashanti,Mampong,23,No,Yes,1.75
+F0871,Maame Adu,Female,28,Tertiary,Central,Cape Coast,4,No,No,2.13
+F0872,Samuel Appiah,Male,68,No formal education,Eastern,Koforidua,12,Yes,Yes,0.98
+F0873,Armah Teye,Male,21,Senior High,Greater Accra,Tema,9,No,Yes,1.67
+F0874,Tettey Ashong,Male,49,Primary,Greater Accra,Ada,16,No,Yes,1.12
+F0875,Abdulai Mahama,Male,28,Junior High,Upper East,Bawku,14,No,Yes,0.75
+F0876,Mohammed Yahaya,Male,53,Junior High,Northern,Tamale,30,No,Yes,0.89
+F0877,Humu Tahiru,Female,39,No formal education,Northern,Tamale,19,Yes,No,2.86
+F0878,Lariba Bawa,Female,41,Tertiary,Upper West,Lawra,23,No,Yes,2.21
+F0879,Yakubu Seidu,Male,53,Junior High,Northern,Savelugu,36,Yes,No,2.71
+F0880,Abdulai Tahiru,Male,58,Tertiary,Upper East,Bolgatanga,5,Yes,Yes,2.3
+F0881,Kwesi Owusu,Male,38,Primary,Ashanti,Ejura,17,Yes,Yes,2.06
+F0882,Elikem Ametepe,Male,70,Senior High,Volta,Ho,4,No,Yes,3.18
+F0883,Adjoa Nkrumah,Female,44,Tertiary,Central,Cape Coast,2,No,No,0.92
+F0884,Tettey Adjei,Male,26,Junior High,Greater Accra,Ada,9,Yes,No,0.53
+F0885,Abla Fiagbe,Female,18,Primary,Volta,Keta,5,No,Yes,0.93
+F0886,Mariama Seidu,Female,28,Senior High,Upper West,Wa,9,No,Yes,3.0
+F0887,Adjoa Osei,Female,54,Junior High,Ashanti,Obuasi,15,Yes,Yes,3.8
+F0888,Ayorkor Annang,Female,46,Tertiary,Greater Accra,Tema,28,No,Yes,0.83
+F0889,Kofi Appiah,Male,35,Junior High,Ashanti,Kumasi,20,Yes,No,0.4
+F0890,Yaw Addo,Male,43,Primary,Eastern,Nkawkaw,9,No,Yes,0.65
+F0891,Yaa Ofori,Female,62,Primary,Ashanti,Kumasi,10,Yes,No,1.09
+F0892,Seidu Sumani,Male,48,Senior High,Upper West,Wa,6,Yes,No,1.8
+F0893,Mahama Tahiru,Male,21,Tertiary,Northern,Savelugu,8,No,Yes,2.25
+F0894,Akua Antwi,Female,20,No formal education,Bono,Dormaa,10,Yes,No,2.39
+F0895,Zenabu Dawuni,Female,43,Senior High,Upper West,Wa,2,No,Yes,2.09
+F0896,Zenabu Alhassan,Female,39,Tertiary,Upper East,Navrongo,5,No,No,4.39
+F0897,Sulemana Salifu,Male,63,No formal education,Northern,Yendi,40,Yes,Yes,1.92
+F0898,Comfort Acheampong,Female,48,No formal education,Ashanti,Mampong,15,No,No,1.07
+F0899,Mercy Appiah,Female,58,Senior High,Ashanti,Obuasi,39,No,Yes,2.4
+F0900,Amina Mahama,Female,49,Senior High,Upper East,Bawku,14,No,Yes,0.93
+F0901,Kwame Addo,Male,36,No formal education,Ashanti,Obuasi,6,No,No,2.27
+F0902,Maame Arthur,Female,52,Senior High,Ashanti,Obuasi,20,Yes,Yes,1.91
+F0903,Kwame Arthur,Male,50,Junior High,Eastern,Akosombo,16,Yes,Yes,1.65
+F0904,Enyonam Dogbe,Female,56,Tertiary,Volta,Ho,44,No,No,4.67
+F0905,Kwadwo Arthur,Male,28,Senior High,Central,Cape Coast,4,No,Yes,1.24
+F0906,Baba Iddrisu,Male,52,Senior High,Upper West,Wa,32,No,No,8.67
+F0907,Kwesi Baffour,Male,33,Junior High,Central,Cape Coast,20,No,No,1.57
+F0908,Dede Teye,Female,59,Primary,Greater Accra,Accra,33,Yes,No,0.5
+F0909,Isaac Ofori,Male,60,Junior High,Western,Takoradi,6,No,Yes,1.88
+F0910,Kwadwo Agyeman,Male,51,No formal education,Ashanti,Mampong,4,Yes,Yes,0.94
+F0911,Ayishetu Imoro,Female,68,Senior High,Upper West,Wa,3,Yes,No,1.61
+F0912,Kaikai Tagoe,Female,46,Primary,Greater Accra,Ada,27,No,Yes,1.37
+F0913,Daniel Nkrumah,Male,19,Junior High,Western,Takoradi,8,Yes,Yes,2.51
+F0914,Isaac Boateng,Male,50,No formal education,Bono,Dormaa,17,No,Yes,1.61
+F0915,Zenabu Iddrisu,Female,59,Primary,Northern,Tamale,6,Yes,Yes,5.21
+F0916,Afua Adu,Female,23,Primary,Central,Mankessim,1,No,No,3.6
+F0917,Ayamga Seidu,Male,23,Junior High,Northern,Tamale,6,No,No,6.82
+F0918,Abdulai Zakaria,Male,32,Senior High,Upper West,Jirapa,5,No,No,3.46
+F0919,Kwadwo Appiah,Male,62,No formal education,Eastern,Nkawkaw,3,No,No,4.08
+F0920,Dramani Yahaya,Male,45,Senior High,Upper East,Bawku,18,Yes,Yes,0.76
+F0921,Elorm Kpodo,Male,69,Senior High,Volta,Keta,16,Yes,Yes,1.49
+F0922,Salamatu Abdul-Rahman,Female,64,Junior High,Northern,Yendi,15,Yes,Yes,1.71
+F0923,Joseph Arthur,Male,47,Senior High,Central,Winneba,24,Yes,No,1.93
+F0924,Kaikai Sowah,Female,53,Junior High,Greater Accra,Tema,6,No,Yes,0.77
+F0925,Grace Asante,Female,35,Primary,Eastern,Nkawkaw,6,No,No,1.63
+F0926,Adjoa Asante,Female,22,Junior High,Bono,Sunyani,5,Yes,Yes,7.24
+F0927,Amina Iddrisu,Female,39,No formal education,Northern,Yendi,5,Yes,No,2.6
+F0928,Kwaku Asante,Male,49,Senior High,Western,Takoradi,13,No,No,2.31
+F0929,Efua Amoah,Female,27,Tertiary,Central,Cape Coast,7,No,No,1.57
+F0930,Baba Sumani,Male,29,Senior High,Northern,Savelugu,16,Yes,Yes,3.01
+F0931,Seidu Abdul-Rahman,Male,18,Junior High,Northern,Tamale,3,No,No,2.89
+F0932,Yakubu Sumani,Male,56,Junior High,Upper East,Bawku,5,No,Yes,3.06
+F0933,Emmanuel Amoah,Male,65,Tertiary,Eastern,Akosombo,20,No,Yes,3.62
+F0934,Alhassan Zakaria,Male,61,Primary,Upper East,Navrongo,23,Yes,Yes,6.29
+F0935,Kwame Amoah,Male,38,No formal education,Central,Cape Coast,25,No,Yes,2.17
+F0936,Comfort Addo,Female,49,Junior High,Bono,Sunyani,8,Yes,No,3.33
+F0937,Michael Quaye,Male,68,Primary,Greater Accra,Tema,9,Yes,Yes,0.54
+F0938,Nii Quaye,Male,49,Primary,Greater Accra,Tema,20,No,Yes,1.02
+F0939,Esi Gyamfi,Female,33,No formal education,Central,Winneba,4,No,No,3.16
+F0940,Samata Zakaria,Female,35,Junior High,Northern,Tamale,7,Yes,No,4.84
+F0941,Lariba Dawuni,Female,56,Primary,Upper East,Bolgatanga,29,No,No,2.66
+F0942,Akwasi Owusu,Male,41,Primary,Central,Cape Coast,29,Yes,No,3.06
+F0943,Akosua Baffour,Female,62,No formal education,Bono,Dormaa,26,No,Yes,3.14
+F0944,Esi Boateng,Female,63,Junior High,Central,Cape Coast,7,No,No,3.7
+F0945,Armah Tagoe,Male,19,Senior High,Greater Accra,Tema,6,No,Yes,1.28
+F0946,Tettey Odoi,Male,56,Primary,Greater Accra,Accra,24,No,Yes,0.87
+F0947,Akua Arthur,Female,37,Senior High,Bono,Sunyani,22,No,Yes,2.86
+F0948,Tettey Narh,Male,45,Senior High,Greater Accra,Ada,9,No,No,0.2
+F0949,Araba Sarpong,Female,32,Primary,Bono,Sunyani,15,No,Yes,2.94
+F0950,Samuel Agyeman,Male,37,Senior High,Eastern,Koforidua,4,No,No,0.2
+F0951,Isaac Quansah,Male,35,Senior High,Ashanti,Mampong,16,Yes,Yes,0.64
+F0952,Araba Mensah,Female,20,Junior High,Western,Tarkwa,10,No,Yes,2.36
+F0953,Issah Zakaria,Male,59,No formal education,Upper East,Bolgatanga,41,Yes,Yes,3.12
+F0954,Samuel Adu,Male,25,No formal education,Central,Mankessim,3,No,Yes,0.9
+F0955,Yakubu Tahiru,Male,37,Tertiary,Upper West,Lawra,8,Yes,Yes,1.64
+F0956,Mohammed Abdul-Rahman,Male,28,Senior High,Upper East,Bawku,7,Yes,No,5.33
+F0957,Nana Gyamfi,Male,26,Tertiary,Central,Mankessim,11,No,Yes,1.35
+F0958,Samata Yakubu,Female,37,Tertiary,Upper East,Bawku,23,Yes,Yes,8.99
+F0959,Fiifi Arthur,Male,66,No formal education,Bono,Berekum,44,Yes,No,2.34
+F0960,Daniel Essien,Male,68,Senior High,Central,Cape Coast,30,No,Yes,2.3
+F0961,Armah Kotey,Male,38,Junior High,Greater Accra,Ada,17,Yes,Yes,2.85
+F0962,Grace Bonsu,Female,44,Senior High,Central,Winneba,4,Yes,Yes,1.95
+F0963,Kwami Ahiable,Male,70,No formal education,Volta,Ho,27,No,Yes,0.99
+F0964,Comfort Danso,Female,30,Primary,Eastern,Akosombo,20,Yes,Yes,1.69
+F0965,Nana Mensah,Male,68,Senior High,Bono,Dormaa,3,Yes,No,2.29
+F0966,Talata Tahiru,Female,23,Senior High,Northern,Savelugu,7,Yes,Yes,1.27
+F0967,Seidu Tahiru,Male,29,Junior High,Upper East,Bawku,10,Yes,No,2.01
+F0968,Kwesi Sarpong,Male,35,Primary,Western,Tarkwa,11,Yes,Yes,1.15
+F0969,Daniel Arthur,Male,19,Primary,Bono,Dormaa,1,Yes,No,4.07
+F0970,Daniel Opoku,Male,61,Tertiary,Ashanti,Kumasi,17,No,No,1.84
+F0971,Yaa Agyeman,Female,63,Junior High,Eastern,Akosombo,10,No,Yes,1.52
+F0972,Daniel Quansah,Male,38,Junior High,Central,Winneba,4,Yes,Yes,1.69
+F0973,Kwadwo Asante,Male,62,Junior High,Central,Winneba,20,Yes,Yes,2.06
+F0974,Araba Bonsu,Female,58,Junior High,Central,Mankessim,10,No,No,2.61
+F0975,Ayorkor Teye,Female,60,Junior High,Greater Accra,Tema,7,No,No,0.59
+F0976,Mercy Danso,Female,60,Junior High,Eastern,Koforidua,22,Yes,Yes,0.96
+F0977,Fiifi Danso,Male,48,Senior High,Ashanti,Mampong,3,No,No,3.49
+F0978,Seidu Haruna,Male,23,Tertiary,Northern,Yendi,11,Yes,Yes,2.25
+F0979,Akwasi Frimpong,Male,66,Tertiary,Western,Takoradi,22,No,Yes,0.77
+F0980,Salamatu Iddrisu,Female,50,Junior High,Northern,Savelugu,17,No,No,3.76
+F0981,Mohammed Alhassan,Male,65,Junior High,Northern,Yendi,40,No,Yes,3.8
+F0982,Talata Dawuni,Female,68,Senior High,Upper West,Jirapa,45,Yes,Yes,1.01
+F0983,Iddrisu Sumani,Male,27,Senior High,Northern,Tamale,7,Yes,No,3.31
+F0984,Salamatu Sumani,Female,39,Junior High,Upper East,Navrongo,20,Yes,Yes,3.64
+F0985,Alhassan Sumani,Male,28,Senior High,Northern,Yendi,14,Yes,No,3.61
+F0986,Mohammed Zakaria,Male,20,Senior High,Upper East,Navrongo,4,Yes,Yes,3.42
+F0987,Memunatu Zakaria,Female,69,Senior High,Upper East,Navrongo,38,No,Yes,1.01
+F0988,Samuel Mensah,Male,66,Senior High,Western,Takoradi,15,Yes,Yes,2.2
+F0989,Yaw Acheampong,Male,67,Primary,Eastern,Koforidua,1,No,No,1.5
+F0990,Amina Alhassan,Female,64,Junior High,Upper West,Lawra,11,Yes,Yes,1.89
+F0991,Afua Amoah,Female,52,Junior High,Western,Tarkwa,11,Yes,Yes,3.03
+F0992,Alhassan Yahaya,Male,45,No formal education,Northern,Yendi,1,No,No,7.0
+F0993,Adoley Lamptey,Female,70,Senior High,Greater Accra,Accra,31,No,No,3.17
+F0994,Efua Acheampong,Female,47,Junior High,Central,Mankessim,5,Yes,No,3.96
+F0995,Mahama Iddrisu,Male,52,Primary,Northern,Savelugu,39,No,No,2.7
+F0996,Yakubu Dawuni,Male,29,Senior High,Upper East,Bolgatanga,7,Yes,Yes,2.89
+F0997,Samata Yahaya,Female,57,Senior High,Northern,Yendi,33,Yes,No,4.56
+F0998,Grace Amoah,Female,61,Senior High,Western,Axim,16,No,No,1.94
+F0999,Samuel Frimpong,Male,53,Junior High,Bono,Sunyani,6,Yes,No,2.53
+F1000,Abukari Yahaya,Male,44,Senior High,Northern,Tamale,9,No,No,4.72
