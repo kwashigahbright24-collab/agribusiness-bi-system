@@ -24,7 +24,7 @@ def get_engine():
         port=int(os.getenv("DB_PORT", "3306")),
         database=os.getenv("DB_NAME", "agribusiness_bi"),
     )
-    return create_engine(url, pool_pre_ping=True)
+    return create_engine(url, pool_pre_ping=True, connect_args={"ssl":{"check_hostname": False}})
 
 def load_data(query, params=None):
     return pd.read_sql(text(query), get_engine(), params=params or {})
